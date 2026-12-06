@@ -1,0 +1,5306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arirang: And Beyond — Interactive</title>
+<style>
+#workskin {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #333;
+  background: #fff;
+}
+#workskin * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#workskin .ws-block {
+  margin-bottom: 3em;
+}
+
+#workskin .ws-divider {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  color: #555;
+  padding: 2em 0;
+  font-family: Arial, sans-serif;
+}
+
+#workskin .ws-silence {
+  text-align: center;
+  padding: 4em 0;
+  font-size: 12px;
+  color: #444;
+  font-style: italic;
+  font-family: Arial, sans-serif;
+  letter-spacing: 0.1em;
+}
+
+#workskin .phone {
+  width: 320px;
+  margin: 0 auto 3em auto;
+  background: #111;
+  border-radius: 40px;
+  border: 2px solid #2a2a2a;
+  padding: 14px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 20px 60px #00000088;
+}
+
+#workskin .phone-screen {
+  background: #000;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+#workskin .lockscreen {
+  background: #0a0a0a;
+  padding: 40px 24px 28px;
+  text-align: center;
+  border-radius: 28px;
+}
+
+#workskin .lock-time {
+  font-size: 52px;
+  font-weight: 100;
+  color: #fff;
+  letter-spacing: -1px;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+#workskin .lock-date {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 24px;
+  letter-spacing: 0.05em;
+}
+
+#workskin .lock-notif-group {
+  margin-bottom: 12px;
+}
+
+#workskin .lock-notif {
+  background: #1c1c1e;
+  border-radius: 14px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+#workskin .lock-notif-header {
+  display: table;
+  width: 100%;
+  margin-bottom: 3px;
+}
+
+#workskin .lock-notif-app {
+  display: table-cell;
+  font-size: 10px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  vertical-align: middle;
+}
+
+#workskin .lock-notif-time {
+  display: table-cell;
+  font-size: 10px;
+  color: #555;
+  text-align: right;
+  vertical-align: middle;
+}
+
+#workskin .lock-notif-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #ddd;
+  margin-bottom: 2px;
+}
+
+#workskin .lock-notif-body {
+  font-size: 11px;
+  color: #888;
+  line-height: 1.4;
+}
+
+#workskin .lock-notif.hybe {
+  border-left: 3px solid #c0a060;
+}
+
+#workskin .lock-notif.member {
+  border-left: 3px solid #7f77dd;
+}
+
+#workskin .lock-notif.weverse {
+  border-left: 3px solid #9ae86e;
+}
+
+#workskin .lock-notif.news {
+  border-left: 3px solid #e05050;
+}
+
+#workskin .lock-notif.instagram {
+  border-left: 3px solid #c13584;
+}
+
+#workskin .lock-unlock-hint {
+  font-size: 11px;
+  color: #444;
+  margin-top: 20px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+#workskin .homescreen {
+  background: #0a0a0a;
+  padding: 28px 16px 20px;
+  border-radius: 28px;
+}
+
+#workskin .home-time {
+  font-size: 32px;
+  font-weight: 200;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 24px;
+  letter-spacing: -0.5px;
+}
+
+#workskin .home-apps {
+  width: 100%;
+}
+
+#workskin .home-apps-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+#workskin .home-app-cell {
+  display: table-cell;
+  width: 25%;
+  text-align: center;
+  vertical-align: top;
+  padding: 4px;
+}
+
+#workskin .home-app-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  margin: 0 auto 4px auto;
+  display: block;
+  text-align: center;
+  line-height: 52px;
+  font-size: 22px;
+}
+
+#workskin .home-app-icon.weverse {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: #9ae86e;
+  font-weight: 900;
+  font-size: 18px;
+}
+
+#workskin .home-app-icon.instagram {
+  background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+  color: #fff;
+  font-size: 16px;
+}
+
+#workskin .home-app-icon.x-app {
+  background: #000;
+  border: 1px solid #333;
+  color: #fff;
+  font-weight: 900;
+  font-size: 15px;
+}
+
+#workskin .home-app-icon.messages {
+  background: #1c7a1c;
+  color: #fff;
+}
+
+#workskin .home-app-icon.camera {
+  background: #1a1a2e;
+  color: #aaa;
+}
+
+#workskin .home-app-icon.music {
+  background: #fc3c44;
+  color: #fff;
+}
+
+#workskin .home-app-icon.news {
+  background: #e0302a;
+  color: #fff;
+  font-size: 14px;
+}
+
+#workskin .home-app-icon.phone-app {
+  background: #28a745;
+  color: #fff;
+}
+
+#workskin .home-app-badge {
+  display: inline-block;
+  background: #e0302a;
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  border-radius: 99px;
+  padding: 1px 5px;
+  margin-bottom: 2px;
+  min-width: 16px;
+  text-align: center;
+}
+
+#workskin .home-app-label {
+  font-size: 9px;
+  color: #888;
+  display: block;
+}
+
+#workskin .wv-app {
+  background: #000;
+  border-radius: 0;
+  font-family: Arial, sans-serif;
+}
+
+#workskin .wv-app-header {
+  background: #000;
+  border-bottom: 1px solid #1a1a1a;
+  padding: 12px 14px 8px;
+  display: table;
+  width: 100%;
+}
+
+#workskin .wv-app-header-left {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .wv-app-logo {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  background: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 22px;
+  font-size: 11px;
+  font-weight: 900;
+  color: #000;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+#workskin .wv-app-brand {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  vertical-align: middle;
+}
+
+#workskin .wv-app-tabs {
+  display: table;
+  width: 100%;
+  background: #000;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .wv-app-tab {
+  display: table-cell;
+  font-size: 10px;
+  color: #555;
+  padding: 8px 4px;
+  text-align: center;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+
+#workskin .wv-app-tab.active {
+  color: #fff;
+  border-bottom: 2px solid #fff;
+  font-weight: 700;
+}
+
+#workskin .wv-notice-list {
+  padding: 12px 14px;
+}
+
+#workskin .wv-notice-row {
+  padding: 10px 0;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .wv-notice-row:last-child {
+  border-bottom: none;
+}
+
+#workskin .wv-notice-row-title {
+  font-size: 12px;
+  color: #ccc;
+  line-height: 1.5;
+  margin-bottom: 3px;
+}
+
+#workskin .wv-notice-row-title.main {
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+#workskin .wv-notice-row-date {
+  font-size: 10px;
+  color: #444;
+}
+
+#workskin .wv-detail {
+  padding: 16px 14px;
+  background: #000;
+}
+
+#workskin .wv-detail-back {
+  font-size: 11px;
+  color: #555;
+  margin-bottom: 12px;
+  letter-spacing: 0.05em;
+}
+
+#workskin .wv-detail-tag {
+  font-size: 9px;
+  color: #666;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+#workskin .wv-detail-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.5;
+  margin-bottom: 4px;
+}
+
+#workskin .wv-detail-date {
+  font-size: 11px;
+  color: #444;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .wv-detail-body {
+  font-size: 12px;
+  color: #aaa;
+  line-height: 1.9;
+}
+
+#workskin .wv-detail-body p {
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+#workskin .wv-detail-section {
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+#workskin .wv-detail-bullet {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 4px;
+  padding-left: 4px;
+}
+
+#workskin .wv-detail-arr {
+  color: #fff;
+  margin-right: 6px;
+}
+
+#workskin .wv-detail-note {
+  font-size: 11px;
+  color: #444;
+  margin-top: 14px;
+  line-height: 1.8;
+  border-top: 1px solid #1a1a1a;
+  padding-top: 10px;
+}
+
+#workskin .wv-detail-note-sym {
+  color: #555;
+}
+
+#workskin .wv-detail-thanks {
+  font-size: 12px;
+  color: #666;
+  margin-top: 14px;
+}
+
+#workskin .x-app {
+  background: #000;
+  font-family: Arial, sans-serif;
+}
+
+#workskin .x-app-header {
+  background: #000;
+  border-bottom: 1px solid #1a1a1a;
+  padding: 12px 14px;
+  display: table;
+  width: 100%;
+}
+
+#workskin .x-app-header-left {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .x-app-header-right {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 10px;
+  color: #555;
+}
+
+#workskin .x-app-logo {
+  display: inline-block;
+  vertical-align: middle;
+  width: 16px;
+  height: 16px;
+  margin-right: 6px;
+}
+
+#workskin .x-app-title {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .x-pills {
+  padding: 8px 12px;
+  border-bottom: 1px solid #1a1a1a;
+  background: #050505;
+}
+
+#workskin .x-pills-label {
+  font-size: 10px;
+  color: #555;
+  margin-right: 4px;
+}
+
+#workskin .x-pill-sm {
+  display: inline-block;
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  border: 1px solid #222;
+  color: #666;
+  background: #0a0a0a;
+  margin-right: 4px;
+  margin-bottom: 2px;
+}
+
+#workskin .x-pill-sm.hot {
+  color: #e05050;
+  border-color: #5a1a1a;
+  background: #1a0505;
+}
+
+#workskin .x-post {
+  display: table;
+  width: 100%;
+  border-bottom: 1px solid #1a1a1a;
+  padding: 10px 12px;
+}
+
+#workskin .x-post:last-child {
+  border-bottom: none;
+}
+
+#workskin .x-post-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 38px;
+}
+
+#workskin .x-post-av-circle {
+  display: block;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .x-post-body {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 4px;
+}
+
+#workskin .x-post-meta {
+  display: table;
+  width: 100%;
+  margin-bottom: 3px;
+}
+
+#workskin .x-post-meta-left {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .x-post-meta-right {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 10px;
+  color: #444;
+  white-space: nowrap;
+}
+
+#workskin .x-post-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #e8e8e8;
+  margin-right: 3px;
+}
+
+#workskin .x-post-handle {
+  font-size: 10px;
+  color: #555;
+}
+
+#workskin .x-post-text {
+  font-size: 12px;
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+#workskin .x-post-tag {
+  color: #1d9bf0;
+}
+
+#workskin .x-post-stats {
+  font-size: 10px;
+  color: #444;
+}
+
+#workskin .x-post-stat {
+  margin-right: 12px;
+}
+
+#workskin .x-post-deleted {
+  padding: 10px 12px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .x-post-deleted-inner {
+  background: #0d0d0d;
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 11px;
+  color: #333;
+  font-style: italic;
+  text-align: center;
+}
+
+#workskin .x-quote {
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-top: 6px;
+  background: #050505;
+}
+
+#workskin .x-quote-name {
+  font-size: 10px;
+  font-weight: 700;
+  color: #888;
+  margin-bottom: 2px;
+}
+
+#workskin .x-quote-text {
+  font-size: 11px;
+  color: #666;
+  line-height: 1.5;
+}
+
+#workskin .x-section-header {
+  padding: 8px 12px;
+  background: #050505;
+  border-bottom: 1px solid #1a1a1a;
+  font-size: 10px;
+  color: #444;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+#workskin .ig-app {
+  background: #000;
+  font-family: Arial, sans-serif;
+}
+
+#workskin .ig-app-header {
+  display: table;
+  width: 100%;
+  border-bottom: 1px solid #1a1a1a;
+  padding: 12px 14px;
+  background: #000;
+}
+
+#workskin .ig-app-header-left {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .ig-app-header-right {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 18px;
+  color: #fff;
+}
+
+#workskin .ig-username {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-verified {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 14px;
+  font-size: 9px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 3px;
+}
+
+#workskin .ig-profile {
+  padding: 14px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .ig-profile-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+#workskin .ig-avatar-cell {
+  display: table-cell;
+  vertical-align: middle;
+  width: 70px;
+}
+
+#workskin .ig-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #333;
+  display: block;
+  text-align: center;
+  line-height: 56px;
+  font-size: 20px;
+  color: #555;
+}
+
+#workskin .ig-stats-cell {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .ig-stats-row {
+  display: table;
+  width: 100%;
+}
+
+#workskin .ig-stat-cell {
+  display: table-cell;
+  text-align: center;
+  vertical-align: top;
+}
+
+#workskin .ig-stat-num {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-stat-label {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .ig-bio-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+#workskin .ig-bio-text {
+  font-size: 11px;
+  color: #aaa;
+  line-height: 1.5;
+}
+
+#workskin .ig-grid-row {
+  display: table;
+  width: 100%;
+}
+
+#workskin .ig-grid-cell {
+  display: table-cell;
+  width: 33.33%;
+  padding: 1px;
+  vertical-align: top;
+}
+
+#workskin .ig-grid-placeholder {
+  display: block;
+  width: 100%;
+  height: 80px;
+  background: #111;
+  border: 1px solid #1a1a1a;
+}
+
+#workskin .ig-grid-placeholder.darker {
+  background: #080808;
+}
+
+#workskin .ig-grid-placeholder.medium {
+  background: #141414;
+}
+
+#workskin .ig-post-detail {
+  border-top: 1px solid #1a1a1a;
+}
+
+#workskin .ig-post-header {
+  display: table;
+  width: 100%;
+  padding: 10px 14px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .ig-post-header-av {
+  display: table-cell;
+  vertical-align: middle;
+  width: 36px;
+}
+
+#workskin .ig-post-header-av-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #222;
+  border: 1px solid #333;
+  display: block;
+}
+
+#workskin .ig-post-header-info {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .ig-post-header-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-post-header-location {
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .ig-carousel {
+  background: #000;
+}
+
+#workskin .ig-carousel-slide {
+  background: #080808;
+  border-bottom: 1px solid #111;
+}
+
+#workskin .ig-carousel-img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  background: #0a0a0a;
+  border: none;
+  text-align: center;
+  line-height: 240px;
+  font-size: 40px;
+  color: #1a1a1a;
+}
+
+#workskin .ig-carousel-img.dark1 {
+  background: #050505;
+}
+
+#workskin .ig-carousel-img.dark2 {
+  background: #0c0c0c;
+}
+
+#workskin .ig-carousel-img.dark3 {
+  background: #080808;
+}
+
+#workskin .ig-carousel-img.dark4 {
+  background: #111;
+}
+
+#workskin .ig-carousel-img img {
+  width: 100%;
+  height: 240px;
+  display: block;
+}
+
+#workskin .ig-carousel-dots {
+  text-align: center;
+  padding: 6px 0;
+  background: #000;
+}
+
+#workskin .ig-carousel-dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #333;
+  margin-right: 4px;
+}
+
+#workskin .ig-carousel-dot.active {
+  background: #3897f0;
+}
+
+#workskin .ig-post-actions {
+  padding: 10px 14px 6px;
+  background: #000;
+}
+
+#workskin .ig-post-actions-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+#workskin .ig-actions-left {
+  display: table-cell;
+  vertical-align: middle;
+  font-size: 18px;
+  color: #fff;
+}
+
+#workskin .ig-actions-right {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 18px;
+  color: #fff;
+}
+
+#workskin .ig-action-icon {
+  margin-right: 12px;
+}
+
+#workskin .ig-likes {
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+#workskin .ig-caption {
+  font-size: 12px;
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+#workskin .ig-caption-user {
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-translate-wrap {
+  margin-bottom: 6px;
+}
+
+#workskin .ig-translate-btn {
+  font-size: 11px;
+  color: #888;
+  border: 1px solid #222;
+  border-radius: 4px;
+  padding: 2px 8px;
+  background: #0a0a0a;
+  cursor: pointer;
+  display: inline-block;
+}
+
+#workskin .ig-translated {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid #1a1a1a;
+  line-height: 1.6;
+  display: none;
+}
+
+#workskin .ig-translate-details summary {
+  font-size: 11px;
+  color: #888;
+  border: 1px solid #222;
+  border-radius: 4px;
+  padding: 2px 8px;
+  background: #0a0a0a;
+  cursor: pointer;
+  display: inline-block;
+  margin-bottom: 4px;
+  list-style: none;
+}
+
+#workskin .ig-translate-details summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ig-translate-content {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 4px;
+  padding: 8px 10px;
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  background: #080808;
+  line-height: 1.7;
+}
+
+#workskin .ig-comments-toggle summary {
+  font-size: 11px;
+  color: #555;
+  cursor: pointer;
+  padding: 4px 14px;
+  list-style: none;
+  display: block;
+}
+
+#workskin .ig-comments-toggle summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ig-comment {
+  display: table;
+  width: 100%;
+  padding: 6px 14px;
+  border-top: 1px solid #0d0d0d;
+}
+
+#workskin .ig-comment-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 28px;
+}
+
+#workskin .ig-comment-av-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #1a1a1a;
+  border: 1px solid #222;
+  display: block;
+}
+
+#workskin .ig-comment-body {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 6px;
+}
+
+#workskin .ig-comment-user {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  margin-right: 4px;
+}
+
+#workskin .ig-comment-text {
+  font-size: 11px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+#workskin .ig-comment-time {
+  font-size: 10px;
+  color: #444;
+  margin-top: 2px;
+}
+
+#workskin .ig-comment-verified {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 11px;
+  font-size: 7px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+#workskin details.ws-toggle {
+  margin-bottom: 1em;
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #050505;
+}
+
+#workskin details.ws-toggle summary {
+  padding: 10px 14px;
+  font-size: 12px;
+  color: #555;
+  cursor: pointer;
+  list-style: none;
+  display: block;
+  border-bottom: 1px solid transparent;
+}
+
+#workskin details.ws-toggle[open] summary {
+  border-bottom: 1px solid #1a1a1a;
+  color: #888;
+}
+
+#workskin details.ws-toggle summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.ws-toggle .ws-toggle-content {
+  padding: 10px 14px;
+}
+
+#workskin .phone-nav {
+  display: table;
+  width: 100%;
+  background: #0a0a0a;
+  border-top: 1px solid #1a1a1a;
+  padding: 8px 0 4px;
+}
+
+#workskin .phone-nav-btn {
+  display: table-cell;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 9px;
+  color: #555;
+  padding: 4px;
+}
+
+#workskin .phone-nav-btn.active {
+  color: #fff;
+}
+
+#workskin .ws-timestamp {
+  text-align: center;
+  font-size: 10px;
+  color: #333;
+  letter-spacing: 0.2em;
+  padding: 1.5em 0;
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+}
+
+#workskin .ws-thread-line {
+  border-left: 2px solid #1a1a1a;
+  margin-left: 20px;
+  padding-left: 12px;
+  margin-bottom: 1em;
+}
+
+#workskin .ws-thread-line.hot {
+  border-left-color: #3a1a1a;
+}
+
+#workskin details.ph summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+#workskin details.ph summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-wrap {
+  display: block;
+  width: 280px;
+  margin: 3em auto;
+  font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif;
+}
+
+#workskin .ph-shell {
+  display: block;
+  background: #0d0d0d;
+  border: 2px solid #2a2a2a;
+  border-radius: 42px;
+  padding: 10px;
+  box-shadow: 0 0 0 1px #333,
+    0 0 60px rgba(0,0,0,0.8),
+    inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+#workskin .ph-notch {
+  display: block;
+  width: 90px;
+  height: 22px;
+  background: #000;
+  border-radius: 0 0 14px 14px;
+  margin: 0 auto;
+}
+
+#workskin .ph-screen {
+  display: block;
+  background: #000;
+  border-radius: 32px;
+  overflow: hidden;
+  height: 560px;
+}
+
+#workskin .ph-status {
+  display: table;
+  width: 100%;
+  height: 28px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  background: #000;
+}
+
+#workskin .ph-status-l {
+  display: table-cell;
+  vertical-align: middle;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .ph-status-r {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 10px;
+  color: #fff;
+}
+
+#workskin .ph-view {
+  display: block;
+  height: 532px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #000;
+}
+
+#workskin .ph-view::-webkit-scrollbar {
+  width: 3px;
+}
+
+#workskin .ph-view::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#workskin .ph-view::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 3px;
+}
+
+#workskin .ph-lock {
+  display: block;
+  background: #000;
+  min-height: 532px;
+}
+
+#workskin .ph-lock-img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  background: #111;
+}
+
+#workskin .ph-lock-img img {
+  width: 100%;
+  display: block;
+  margin-top: -20px;
+}
+
+#workskin .ph-lock-time {
+  display: block;
+  text-align: center;
+  padding: 10px 0 4px;
+}
+
+#workskin .ph-lock-hm {
+  display: block;
+  font-size: 54px;
+  font-weight: 100;
+  color: #fff;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+#workskin .ph-lock-date {
+  display: block;
+  font-size: 11px;
+  color: #999;
+  margin-top: 2px;
+  letter-spacing: 0.02em;
+}
+
+#workskin .ph-notifs {
+  display: block;
+  padding: 8px 10px 0;
+}
+
+#workskin .ph-notif {
+  display: table;
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(30,30,32,0.92);
+  border-radius: 12px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+
+#workskin .ph-notif-ic {
+  display: table-cell;
+  vertical-align: middle;
+  width: 26px;
+}
+
+#workskin .ph-notif-ic-inner {
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  text-align: center;
+  line-height: 22px;
+  font-size: 11px;
+}
+
+#workskin .ph-notif-body {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .ph-notif-app {
+  display: block;
+  font-size: 9px;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 1px;
+}
+
+#workskin .ph-notif-text {
+  display: block;
+  font-size: 11px;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+#workskin .ph-notif-t {
+  display: table-cell;
+  vertical-align: top;
+  font-size: 9px;
+  color: #444;
+  white-space: nowrap;
+  padding-left: 4px;
+}
+
+#workskin details.ph-lock-wrap > summary {
+  display: block;
+  text-align: center;
+  padding: 14px 0 12px;
+  list-style: none;
+  cursor: pointer;
+}
+
+#workskin details.ph-lock-wrap > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-unlock-btn {
+  display: inline-block;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 16px;
+  padding: 7px 22px;
+  font-size: 11px;
+  color: #bbb;
+  letter-spacing: 0.08em;
+  background: rgba(255,255,255,0.06);
+}
+
+#workskin .ph-unlock-hint {
+  display: block;
+  font-size: 9px;
+  color: #2a2a2a;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-top: 5px;
+}
+
+#workskin details.ph-lock-wrap[open] > summary {
+  display: none;
+}
+
+#workskin .ph-home {
+  display: block;
+  padding: 12px 8px;
+  background: #000;
+  min-height: 532px;
+}
+
+#workskin .ph-home-label {
+  display: block;
+  text-align: center;
+  font-size: 9px;
+  color: #222;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  padding-bottom: 14px;
+}
+
+#workskin .ph-app-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+#workskin .ph-app-cell {
+  display: table-cell;
+  width: 25%;
+  text-align: center;
+  vertical-align: top;
+  padding: 2px;
+}
+
+#workskin details.ph-app > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+#workskin details.ph-app > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-icon {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  margin: 0 auto 4px;
+  text-align: center;
+  line-height: 52px;
+  font-size: 24px;
+}
+
+#workskin .ph-icon-lbl {
+  display: block;
+  font-size: 9px;
+  color: #ccc;
+}
+
+#workskin .ic-weverse {
+  background: #000;
+  border: 1px solid #2a2a2a;
+}
+
+#workskin .ic-naver {
+  background: #03c75a;
+}
+
+#workskin .ic-youtube {
+  background: #ff0000;
+}
+
+#workskin .ic-tiktok {
+  background: #010101;
+  border: 1px solid #2a2a2a;
+}
+
+#workskin .ic-google {
+  background: #fff;
+}
+
+#workskin .ic-messages {
+  background: #34c759;
+}
+
+#workskin .ic-instagram {
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+}
+
+#workskin details.ph-app[open] > summary {
+  display: none;
+}
+
+#workskin .ph-app-screen {
+  display: block;
+  min-height: 500px;
+  background: #000;
+}
+
+#workskin .ph-app-bar {
+  display: table;
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #111;
+  background: #000;
+}
+
+#workskin .ph-app-bar-l {
+  display: table-cell;
+  vertical-align: middle;
+  width: 36px;
+}
+
+#workskin .ph-app-bar-c {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .ph-app-bar-r {
+  display: table-cell;
+  vertical-align: middle;
+  width: 36px;
+  text-align: right;
+  font-size: 13px;
+  color: #fff;
+}
+
+#workskin details.ph-back > summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: #fff;
+  line-height: 1;
+  padding: 0;
+}
+
+#workskin details.ph-back > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.ph-back[open] ~ .ph-app-screen {
+  display: none;
+}
+
+#workskin details.ph-back[open] .ph-home {
+  display: block;
+}
+
+#workskin .ph-app-body {
+  display: block;
+  max-height: 488px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #000;
+}
+
+#workskin .ph-app-body::-webkit-scrollbar {
+  width: 2px;
+}
+
+#workskin .ph-app-body::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+}
+
+#workskin .ph-placeholder {
+  display: block;
+  text-align: center;
+  padding: 60px 20px;
+  color: #2a2a2a;
+  font-size: 11px;
+}
+
+#workskin .ph-placeholder-ic {
+  display: block;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+#workskin .ph-x-header {
+  display: table;
+  width: 100%;
+  padding: 8px 12px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #111;
+  background: #000;
+}
+
+#workskin .ph-x-header-l {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .ph-x-header-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #e8e8e8;
+}
+
+#workskin .ph-x-header-r {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 10px;
+  color: #444;
+  white-space: nowrap;
+}
+
+#workskin .ph-x-live {
+  color: #e05050;
+  font-size: 10px;
+}
+
+#workskin .ph-x-pills {
+  display: block;
+  padding: 6px 10px;
+  border-bottom: 1px solid #0f0f0f;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+#workskin .ph-x-pill {
+  display: inline-block;
+  background: #1a1a1a;
+  border: 1px solid #222;
+  border-radius: 12px;
+  padding: 3px 10px;
+  font-size: 10px;
+  color: #888;
+  margin-right: 6px;
+  white-space: nowrap;
+}
+
+#workskin .ph-x-pill.hot {
+  background: #1a1209;
+  border-color: #3a2a12;
+  color: #d4a843;
+}
+
+#workskin .ph-tweet {
+  display: table;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border-bottom: 1px solid #0f0f0f;
+}
+
+#workskin .ph-tweet-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 34px;
+}
+
+#workskin .ph-tweet-av-circle {
+  display: block;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 28px;
+  font-size: 9px;
+  font-weight: 700;
+  color: #fff;
+  background: #333;
+}
+
+#workskin .ph-tweet-body {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 4px;
+}
+
+#workskin .ph-tweet-meta {
+  display: table;
+  width: 100%;
+  margin-bottom: 3px;
+}
+
+#workskin .ph-tweet-meta-l {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .ph-tweet-meta-r {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 9px;
+  color: #444;
+  white-space: nowrap;
+}
+
+#workskin .ph-tweet-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #e8e8e8;
+  margin-right: 3px;
+}
+
+#workskin .ph-tweet-handle {
+  font-size: 10px;
+  color: #555;
+}
+
+#workskin .ph-tweet-text {
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.55;
+  margin-bottom: 5px;
+}
+
+#workskin .ph-tweet-tag {
+  color: #1d9bf0;
+}
+
+#workskin .ph-tweet-stats {
+  font-size: 10px;
+  color: #444;
+}
+
+#workskin .ph-tweet-stat {
+  margin-right: 10px;
+}
+
+#workskin .ph-tweet-quote {
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  padding: 7px 9px;
+  margin-top: 5px;
+  background: #050505;
+}
+
+#workskin .ph-tweet-quote-name {
+  font-size: 10px;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 2px;
+}
+
+#workskin .ph-tweet-quote-text {
+  font-size: 10px;
+  color: #555;
+  line-height: 1.4;
+}
+
+#workskin .ph-x-divider {
+  display: block;
+  padding: 6px 12px;
+  background: #050505;
+  border-bottom: 1px solid #111;
+  font-size: 9px;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+#workskin .ph-tweet-deleted {
+  display: block;
+  margin: 4px 12px;
+  padding: 8px 10px;
+  background: #080808;
+  border: 1px solid #111;
+  border-radius: 8px;
+  font-size: 10px;
+  color: #2a2a2a;
+  font-style: italic;
+  text-align: center;
+}
+
+#workskin details.ph-quotes > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 8px 12px;
+  font-size: 10px;
+  color: #1d9bf0;
+  border-top: 1px solid #0f0f0f;
+}
+
+#workskin details.ph-quotes > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-quotes-inner {
+  background: #030303;
+}
+
+#workskin .ph-ig-bar {
+  display: table;
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #111;
+}
+
+#workskin .ph-ig-bar-l {
+  display: table-cell;
+  vertical-align: middle;
+  width: 30px;
+}
+
+#workskin .ph-ig-bar-c {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ph-ig-bar-r {
+  display: table-cell;
+  vertical-align: middle;
+  width: 30px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .ph-ig-verified {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 12px;
+  font-size: 7px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+#workskin .ph-ig-profile {
+  display: block;
+  padding: 10px 12px 6px;
+}
+
+#workskin .ph-ig-profile-top {
+  display: table;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+#workskin .ph-ig-av-cell {
+  display: table-cell;
+  vertical-align: middle;
+  width: 70px;
+}
+
+#workskin .ph-ig-av-ring {
+  display: block;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 2px;
+}
+
+#workskin .ph-ig-av-inner {
+  display: block;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #000;
+  overflow: hidden;
+  text-align: center;
+  line-height: 58px;
+}
+
+#workskin .ph-ig-av-inner img {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: block;
+}
+
+#workskin .ph-ig-stats-cell {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .ph-ig-stats {
+  display: table;
+  width: 100%;
+}
+
+#workskin .ph-ig-stat {
+  display: table-cell;
+  text-align: center;
+}
+
+#workskin .ph-ig-stat-n {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+}
+
+#workskin .ph-ig-stat-l {
+  display: block;
+  font-size: 9px;
+  color: #888;
+  margin-top: 1px;
+}
+
+#workskin .ph-ig-bio {
+  display: block;
+  padding: 0 12px 6px;
+}
+
+#workskin .ph-ig-bio-name {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+#workskin .ph-ig-bio-text {
+  display: block;
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .ph-ig-btns {
+  display: table;
+  width: 100%;
+  padding: 0 12px 8px;
+  box-sizing: border-box;
+}
+
+#workskin .ph-ig-btn-c {
+  display: table-cell;
+  padding-right: 4px;
+}
+
+#workskin .ph-ig-btn-c:last-child {
+  padding-right: 0;
+}
+
+#workskin .ph-ig-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background: #1a1a1a;
+  border-radius: 7px;
+  padding: 5px 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .ph-ig-hls {
+  display: block;
+  padding: 2px 12px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#workskin .ph-ig-hl {
+  display: inline-block;
+  text-align: center;
+  margin-right: 10px;
+  vertical-align: top;
+  white-space: normal;
+  width: 54px;
+}
+
+#workskin .ph-ig-hl-ring {
+  display: block;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #2a2a2a;
+  background: #0d0d0d;
+  text-align: center;
+  line-height: 48px;
+  font-size: 18px;
+  margin: 0 auto 3px;
+}
+
+#workskin .ph-ig-hl-lbl {
+  display: block;
+  font-size: 9px;
+  color: #888;
+}
+
+#workskin .ph-ig-tabs {
+  display: table;
+  width: 100%;
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+}
+
+#workskin .ph-ig-tab {
+  display: table-cell;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+#workskin .ph-ig-tab.on {
+  color: #fff;
+  border-bottom: 1px solid #fff;
+}
+
+#workskin .ph-ig-grid-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 1px;
+}
+
+#workskin .ph-ig-grid-c {
+  display: table-cell;
+  width: 33.33%;
+  padding-right: 1px;
+}
+
+#workskin .ph-ig-grid-c:last-child {
+  padding-right: 0;
+}
+
+#workskin .ph-ig-thumb {
+  display: block;
+  width: 100%;
+  height: 78px;
+  background: #0d0d0d;
+  overflow: hidden;
+}
+
+#workskin .ph-ig-thumb img {
+  width: 100%;
+  height: 78px;
+  display: block;
+}
+
+#workskin details.ph-post > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+}
+
+#workskin details.ph-post > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.ph-post[open] > summary {
+  display: none;
+}
+
+#workskin .ph-post-back {
+  display: block;
+  text-align: center;
+  padding: 6px;
+  border-bottom: 1px solid #111;
+}
+
+#workskin details.ph-post-back-d > summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 10px;
+  color: #333;
+  letter-spacing: 0.1em;
+}
+
+#workskin details.ph-post-back-d > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.ph-post-back-d[open] ~ .ph-post-full {
+  display: none;
+}
+
+#workskin details.ph-post-back-d[open] ~ .ph-ig-grid-section {
+  display: block;
+}
+
+#workskin .ph-post-header {
+  display: table;
+  width: 100%;
+  padding: 8px 10px;
+  box-sizing: border-box;
+}
+
+#workskin .ph-post-av-c {
+  display: table-cell;
+  vertical-align: middle;
+  width: 32px;
+}
+
+#workskin .ph-post-av-ring {
+  display: block;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 1px;
+}
+
+#workskin .ph-post-av-inner {
+  display: block;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #000;
+  overflow: hidden;
+  text-align: center;
+  line-height: 26px;
+}
+
+#workskin .ph-post-av-inner img {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: block;
+}
+
+#workskin .ph-post-info-c {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .ph-post-uname {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ph-post-loc {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .ph-post-menu {
+  display: table-cell;
+  vertical-align: middle;
+  width: 22px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .ph-post-img {
+  display: block;
+  width: 100%;
+  background: #0d0d0d;
+  overflow: hidden;
+}
+
+#workskin .ph-post-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 260px;
+}
+
+#workskin .ph-carousel-dots {
+  display: block;
+  text-align: center;
+  padding: 4px 0;
+}
+
+#workskin .ph-dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #222;
+  margin: 0 2px;
+  vertical-align: middle;
+}
+
+#workskin .ph-dot.on {
+  background: #3897f0;
+}
+
+#workskin details.ph-slide > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  text-align: center;
+  padding: 4px 0;
+}
+
+#workskin details.ph-slide > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-next-btn {
+  display: inline-block;
+  border: 1px solid #1a1a1a;
+  border-radius: 6px;
+  padding: 3px 12px;
+  font-size: 10px;
+  color: #666;
+}
+
+#workskin details.ph-slide[open] > summary {
+  display: none;
+}
+
+#workskin .ph-post-actions {
+  display: table;
+  width: 100%;
+  padding: 6px 10px 2px;
+  box-sizing: border-box;
+}
+
+#workskin .ph-post-actions-l {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .ph-post-actions-r {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+}
+
+#workskin .ph-action {
+  display: inline-block;
+  font-size: 18px;
+  margin-right: 8px;
+  color: #fff;
+  vertical-align: middle;
+}
+
+#workskin .ph-post-likes {
+  display: block;
+  padding: 2px 10px 2px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ph-post-caption {
+  display: block;
+  padding: 2px 10px 3px;
+  font-size: 11px;
+  color: #fff;
+  line-height: 1.5;
+}
+
+#workskin .ph-caption-u {
+  font-weight: 700;
+  margin-right: 3px;
+}
+
+#workskin .ph-post-time {
+  display: block;
+  padding: 0 10px 6px;
+  font-size: 9px;
+  color: #333;
+  letter-spacing: 0.04em;
+}
+
+#workskin details.ph-translate > summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 10px;
+  color: #888;
+  text-decoration: underline;
+  padding: 0 10px 6px;
+  text-underline-offset: 2px;
+}
+
+#workskin details.ph-translate > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-translated {
+  display: block;
+  padding: 2px 10px 6px;
+  font-size: 10px;
+  color: #888;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+#workskin details.ph-comments > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 10px;
+  color: #444;
+  padding: 4px 10px 6px;
+  border-top: 1px solid #0a0a0a;
+}
+
+#workskin details.ph-comments > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-comment {
+  display: table;
+  width: 100%;
+  padding: 4px 10px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #080808;
+}
+
+#workskin .ph-comment-av-c {
+  display: table-cell;
+  vertical-align: top;
+  width: 24px;
+}
+
+#workskin .ph-comment-av {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #1a1a1a;
+  text-align: center;
+  line-height: 20px;
+  font-size: 10px;
+}
+
+#workskin .ph-comment-body-c {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 5px;
+}
+
+#workskin .ph-comment-u {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  margin-right: 2px;
+}
+
+#workskin .ph-comment-t {
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .ph-comment-meta {
+  display: block;
+  font-size: 9px;
+  color: #333;
+  margin-top: 2px;
+}
+
+#workskin .phone-state,
+#workskin .ig-state {
+  display: none;
+}
+
+#workskin .phone-wrap {
+  width: 300px;
+  margin: 3em auto;
+  font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif;
+}
+
+#workskin .phone-shell {
+  background: #000;
+  border-radius: 42px;
+  padding: 12px;
+  position: relative;
+  box-shadow: 0 0 0 2px #1a1a1a, 0 0 0 10px #0a0a0a, 0 30px 80px rgba(0,0,0,0.9);
+}
+
+#workskin .phone-notch {
+  display: block;
+  width: 80px;
+  height: 20px;
+  background: #000;
+  border-radius: 10px;
+  margin: 0 auto 2px;
+}
+
+#workskin .phone-screen {
+  background: #0a0a0a;
+  border-radius: 30px;
+  overflow: hidden;
+  position: relative;
+  height: 580px;
+}
+
+#workskin .stage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+#workskin .stage-off {
+  opacity: 1;
+}
+
+#workskin .phone-wrap #ph-lock:checked ~ .phone-shell .phone-screen .stage-off {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-lock:checked ~ .phone-shell .phone-screen .stage-lock {
+  opacity: 1;
+}
+
+#workskin .phone-wrap #ph-home:checked ~ .phone-shell .phone-screen .stage-off {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-home:checked ~ .phone-shell .phone-screen .stage-lock {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-home:checked ~ .phone-shell .phone-screen .stage-home {
+  opacity: 1;
+}
+
+#workskin .phone-wrap #ph-ig:checked ~ .phone-shell .phone-screen .stage-off {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-ig:checked ~ .phone-shell .phone-screen .stage-lock {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-ig:checked ~ .phone-shell .phone-screen .stage-home {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-ig:checked ~ .phone-shell .phone-screen .stage-ig {
+  opacity: 1;
+}
+
+#workskin .phone-wrap #ig-2:checked ~ .phone-shell .phone-screen .ig-slide-1 {
+  display: none;
+}
+
+#workskin .phone-wrap #ig-2:checked ~ .phone-shell .phone-screen .ig-slide-2 {
+  display: block;
+}
+
+#workskin .phone-wrap #ig-3:checked ~ .phone-shell .phone-screen .ig-slide-1 {
+  display: none;
+}
+
+#workskin .phone-wrap #ig-3:checked ~ .phone-shell .phone-screen .ig-slide-3 {
+  display: block;
+}
+
+#workskin .phone-wrap #ig-2:checked ~ .phone-shell .phone-screen .ig-dot-1 {
+  background: #333;
+}
+
+#workskin .phone-wrap #ig-2:checked ~ .phone-shell .phone-screen .ig-dot-2 {
+  background: #fff;
+}
+
+#workskin .phone-wrap #ig-3:checked ~ .phone-shell .phone-screen .ig-dot-1 {
+  background: #333;
+}
+
+#workskin .phone-wrap #ig-3:checked ~ .phone-shell .phone-screen .ig-dot-3 {
+  background: #fff;
+}
+
+#workskin .wake-label {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  cursor: pointer;
+  text-align: center;
+  padding-top: 44%;
+  box-sizing: border-box;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #444;
+}
+
+#workskin .lock {
+  background: #000;
+  color: #fff;
+  min-height: 100%;
+}
+
+#workskin .lock-wallpaper {
+  display: block;
+  width: 100%;
+  max-height: 180px;
+  overflow: hidden;
+}
+
+#workskin .lock-wallpaper img {
+  width: 100%;
+  display: block;
+}
+
+#workskin .lock-date {
+  text-align: center;
+  padding: 12px 20px 0;
+}
+
+#workskin .lock-date small {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: rgba(255,255,255,0.5);
+}
+
+#workskin .lock-time {
+  font-size: 56px;
+  font-weight: 200;
+  line-height: 1;
+  margin-top: 4px;
+  text-align: center;
+}
+
+#workskin .lock-notifs {
+  padding: 14px 10px 60px;
+}
+
+#workskin .notif {
+  display: table;
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(38,38,42,0.88);
+  border-radius: 13px;
+  padding: 9px 11px;
+  margin-bottom: 6px;
+}
+
+#workskin .notif-ic {
+  display: table-cell;
+  vertical-align: middle;
+  width: 32px;
+  height: 30px;
+  border-radius: 7px;
+  text-align: center;
+  line-height: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .notif-main {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .notif-head {
+  display: table;
+  width: 100%;
+  margin-bottom: 2px;
+}
+
+#workskin .notif-head span:first-child {
+  display: table-cell;
+  font-size: 10px;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+#workskin .notif-head span:last-child {
+  display: table-cell;
+  font-size: 10px;
+  color: #666;
+  text-align: right;
+}
+
+#workskin .notif-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .notif-body-text {
+  font-size: 12px;
+  color: #ccc;
+}
+
+#workskin .lock-swipe {
+  display: block;
+  text-align: center;
+  padding: 12px 0 18px;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: rgba(255,255,255,0.4);
+  cursor: pointer;
+}
+
+#workskin .home {
+  background: #000;
+  min-height: 100%;
+}
+
+#workskin .home-grid {
+  display: block;
+  padding: 40px 14px 16px;
+}
+
+#workskin .home-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+#workskin .home-cell {
+  display: table-cell;
+  width: 25%;
+  text-align: center;
+  vertical-align: top;
+}
+
+#workskin .home-icon {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  background: rgba(255,255,255,0.1);
+  margin: 0 auto 4px;
+  text-align: center;
+  line-height: 52px;
+  font-size: 22px;
+  color: rgba(255,255,255,0.5);
+}
+
+#workskin .home-lbl {
+  display: block;
+  font-size: 10px;
+  color: rgba(255,255,255,0.6);
+}
+
+#workskin .home-ig {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  margin: 0 auto 4px;
+  text-align: center;
+  line-height: 52px;
+  font-size: 22px;
+  cursor: pointer;
+  position: relative;
+}
+
+#workskin .home-ig-badge {
+  display: block;
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ef4444;
+  font-size: 8px;
+  text-align: center;
+  line-height: 18px;
+  color: #fff;
+  font-weight: 700;
+}
+
+#workskin .ig-screen {
+  background: #000;
+  color: #fff;
+  min-height: 100%;
+}
+
+#workskin .ig-topbar {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 8px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #111;
+}
+
+#workskin .ig-back {
+  display: table-cell;
+  vertical-align: middle;
+  width: 30px;
+}
+
+#workskin .ig-back label {
+  display: block;
+  font-size: 20px;
+  color: #fff;
+  cursor: pointer;
+}
+
+#workskin .ig-username {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-topbar-r {
+  display: table-cell;
+  vertical-align: middle;
+  width: 30px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .ig-check {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 13px;
+  font-size: 8px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+#workskin .ig-profile-row {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 6px;
+  box-sizing: border-box;
+}
+
+#workskin .ig-av-wrap {
+  display: table-cell;
+  vertical-align: middle;
+  width: 68px;
+}
+
+#workskin .ig-av-ring {
+  display: block;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 2px;
+}
+
+#workskin .ig-av-inner {
+  display: block;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #000;
+  overflow: hidden;
+}
+
+#workskin .ig-av-inner img {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: block;
+}
+
+#workskin .ig-stats-wrap {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .ig-stat {
+  display: inline-block;
+  text-align: center;
+  width: 30%;
+}
+
+#workskin .ig-stat-n {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-stat-l {
+  display: block;
+  font-size: 9px;
+  color: #888;
+}
+
+#workskin .ig-bio-wrap {
+  padding: 0 12px 6px;
+}
+
+#workskin .ig-bio-name {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+#workskin .ig-bio-text {
+  display: block;
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .ig-btns-row {
+  display: table;
+  width: 100%;
+  padding: 0 12px 8px;
+  box-sizing: border-box;
+}
+
+#workskin .ig-btn {
+  display: table-cell;
+  text-align: center;
+  background: #1a1a1a;
+  border-radius: 7px;
+  padding: 5px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .ig-hls-row {
+  display: block;
+  padding: 2px 12px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#workskin .ig-hl {
+  display: inline-block;
+  text-align: center;
+  margin-right: 10px;
+  vertical-align: top;
+  width: 52px;
+  white-space: normal;
+}
+
+#workskin .ig-hl-ring {
+  display: block;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid #2a2a2a;
+  background: #0d0d0d;
+  text-align: center;
+  line-height: 46px;
+  font-size: 18px;
+  margin: 0 auto 3px;
+}
+
+#workskin .ig-hl-lbl {
+  display: block;
+  font-size: 9px;
+  color: #888;
+}
+
+#workskin .ig-tabs-row {
+  display: table;
+  width: 100%;
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+}
+
+#workskin .ig-tab {
+  display: table-cell;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+#workskin .ig-tab-on {
+  color: #fff;
+  border-bottom: 1px solid #fff;
+}
+
+#workskin .ig-grid-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 1px;
+}
+
+#workskin .ig-grid-c {
+  display: table-cell;
+  width: 33.33%;
+  padding-right: 1px;
+}
+
+#workskin .ig-grid-c:last-child {
+  padding-right: 0;
+}
+
+#workskin .ig-thumb {
+  display: block;
+  width: 100%;
+  height: 78px;
+  background: #0d0d0d;
+  overflow: hidden;
+}
+
+#workskin .ig-thumb-tap {
+  text-align: center;
+  line-height: 78px;
+  font-size: 24px;
+  background: #1a1209;
+  text-decoration: none;
+  cursor: pointer;
+  color: #5a4a2a;
+}
+
+#workskin .ig-post {
+  border-top: 3px solid #111;
+  margin-top: 2px;
+  padding-top: 4px;
+}
+
+#workskin .ig-post-header {
+  display: table;
+  width: 100%;
+  padding: 8px 10px;
+  box-sizing: border-box;
+}
+
+#workskin .ig-post-info {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .ig-carousel {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  background: #111;
+  overflow: hidden;
+}
+
+#workskin .ig-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+
+#workskin .ig-slide-1 {
+  display: block;
+}
+
+#workskin .ig-dots-row {
+  display: block;
+  text-align: center;
+  padding: 7px 0;
+}
+
+#workskin .ig-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #333;
+  margin: 0 3px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+#workskin .ig-dot-1 {
+  background: #fff;
+}
+
+#workskin .ig-post-actions {
+  display: block;
+  padding: 6px 12px 3px;
+  font-size: 20px;
+  color: #fff;
+}
+
+#workskin .ig-post-likes {
+  display: block;
+  padding: 2px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-post-caption {
+  display: block;
+  padding: 2px 12px 3px;
+  font-size: 12px;
+  color: #fff;
+  line-height: 1.5;
+}
+
+#workskin .ig-post-time {
+  display: block;
+  padding: 0 12px 6px;
+  font-size: 9px;
+  color: #444;
+}
+
+#workskin details.ig-expand > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 10px;
+  color: #888;
+  padding: 3px 12px;
+}
+
+#workskin details.ig-expand > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ig-translated {
+  font-size: 10px;
+  color: #888;
+  font-style: italic;
+  padding: 2px 12px 4px;
+  line-height: 1.5;
+}
+
+#workskin .ig-comment {
+  display: table;
+  width: 100%;
+  padding: 4px 12px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #080808;
+}
+
+#workskin .ig-comment-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 24px;
+  text-align: center;
+  font-size: 14px;
+}
+
+#workskin .ig-comment-body {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 6px;
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .ig-comment-meta {
+  display: block;
+  font-size: 9px;
+  color: #333;
+  margin-top: 2px;
+}
+
+#workskin .pv6-wrap * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#workskin .pv6-wrap {
+  width: 292px;
+  margin: 3em auto;
+  font-family: -apple-system,'Helvetica Neue',Arial,sans-serif;
+}
+
+#workskin .pv6-shell {
+  background: #0d0d0d;
+  border-radius: 44px;
+  padding: 11px;
+  box-shadow: 0 0 0 2px #1e1e1e,0 0 0 9px #111,0 30px 70px rgba(0,0,0,.9);
+}
+
+#workskin .pv6-notch {
+  display: block;
+  width: 80px;
+  height: 20px;
+  background: #000;
+  border-radius: 10px;
+  margin: 0 auto 2px;
+}
+
+#workskin .pv6-screen {
+  background: #000;
+  border-radius: 32px;
+  overflow: hidden;
+  height: 530px;
+  position: relative;
+}
+
+#workskin .pv6-pane {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #000;
+  display: none;
+}
+
+#workskin .pv6-pane::-webkit-scrollbar {
+  width: 2px;
+}
+
+#workskin .pv6-pane::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+}
+
+#workskin #pv6-off {
+  display: block;
+}
+
+#workskin .pv6-pane:target {
+  display: block;
+}
+
+#workskin #pv6-lock:target ~ #pv6-off,
+#workskin #pv6-home:target ~ #pv6-off,
+#workskin #pv6-ig:target ~ #pv6-off,
+#workskin #pv6-post:target ~ #pv6-off {
+  display: none;
+}
+
+#workskin .pv6-cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  text-decoration: none;
+}
+
+#workskin .pv6-back {
+  display: block;
+  width: 30px;
+  font-size: 22px;
+  color: #fff;
+  text-decoration: none;
+  line-height: 1;
+}
+
+#workskin .pv6-off {
+  background: #000;
+  height: 530px;
+  position: relative;
+}
+
+#workskin .pv6-off-bar {
+  display: block;
+  width: 36px;
+  height: 4px;
+  background: #141414;
+  border-radius: 2px;
+  margin: 0 auto 6px;
+}
+
+#workskin .pv6-off-hint {
+  display: block;
+  text-align: center;
+  font-size: 9px;
+  color: #1a1a1a;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  padding-top: 45%;
+}
+
+#workskin .pv6-lock {
+  height: 530px;
+  position: relative;
+}
+
+#workskin .pv6-lock-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+#workskin .pv6-lock-bg img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#workskin .pv6-lock-ui {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+#workskin .pv6-clock {
+  display: block;
+  text-align: center;
+  padding-top: 44px;
+}
+
+#workskin .pv6-hm {
+  display: block;
+  font-size: 64px;
+  font-weight: 100;
+  color: #fff;
+  letter-spacing: -3px;
+  line-height: 1;
+}
+
+#workskin .pv6-dt {
+  display: block;
+  text-align: center;
+  font-size: 11px;
+  color: rgba(255,255,255,.55);
+  margin-top: 3px;
+  letter-spacing: .07em;
+}
+
+#workskin .pv6-nfs {
+  display: block;
+  padding: 14px 10px 0;
+}
+
+#workskin .pv6-nf {
+  display: table;
+  width: 100%;
+  background: rgba(22,22,24,.9);
+  border-radius: 13px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+
+#workskin .pv6-nf-ic {
+  display: table-cell;
+  vertical-align: middle;
+  width: 28px;
+  height: 26px;
+  border-radius: 7px;
+  text-align: center;
+  line-height: 26px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .pv6-nf-b {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .pv6-nf-r {
+  display: table;
+  width: 100%;
+  margin-bottom: 1px;
+}
+
+#workskin .pv6-nf-app {
+  display: table-cell;
+  font-size: 9px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+#workskin .pv6-nf-tm {
+  display: table-cell;
+  font-size: 9px;
+  color: #555;
+  text-align: right;
+}
+
+#workskin .pv6-nf-title {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .pv6-nf-msg {
+  display: block;
+  font-size: 10px;
+  color: #aaa;
+}
+
+#workskin .pv6-swipe {
+  display: block;
+  text-align: center;
+  padding: 14px 0 18px;
+  font-size: 9px;
+  color: rgba(255,255,255,.28);
+  letter-spacing: .25em;
+  text-transform: uppercase;
+}
+
+#workskin .pv6-home {
+  min-height: 530px;
+  position: relative;
+}
+
+#workskin .pv6-home-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+#workskin .pv6-home-bg img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#workskin .pv6-home-ui {
+  position: relative;
+  z-index: 2;
+  padding: 30px 14px 16px;
+}
+
+#workskin .pv6-home-time {
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255,255,255,.75);
+  margin-bottom: 26px;
+}
+
+#workskin .pv6-app-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+#workskin .pv6-ac {
+  display: table-cell;
+  width: 25%;
+  text-align: center;
+  vertical-align: top;
+}
+
+#workskin .pv6-ai {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  background: rgba(255,255,255,.1);
+  margin: 0 auto 4px;
+  text-align: center;
+  line-height: 52px;
+  font-size: 22px;
+  color: rgba(255,255,255,.5);
+  position: relative;
+}
+
+#workskin .pv6-al {
+  display: block;
+  font-size: 9px;
+  color: rgba(255,255,255,.65);
+  text-align: center;
+}
+
+#workskin .pv6-ig-icon {
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  color: #fff;
+}
+
+#workskin .pv6-badge {
+  display: block;
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ef4444;
+  font-size: 8px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  line-height: 18px;
+}
+
+#workskin .pv6-lock-link {
+  display: block;
+  text-align: right;
+  padding-top: 230px;
+  padding-right: 6px;
+}
+
+#workskin .pv6-lock-link a {
+  font-size: 9px;
+  color: rgba(255,255,255,.2);
+  letter-spacing: .1em;
+  text-decoration: none;
+}
+
+#workskin .pv6-ig {
+  background: #000;
+  color: #fff;
+  min-height: 530px;
+}
+
+#workskin .pv6-ig-bar {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 8px;
+  border-bottom: 1px solid #111;
+  background: #000;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+#workskin .pv6-ig-bar > * {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .pv6-ig-bar-m {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .pv6-ig-bar-r {
+  width: 30px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .pv6-chk {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 13px;
+  font-size: 8px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+#workskin .pv6-ig-prof {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 6px;
+}
+
+#workskin .pv6-av-ring {
+  display: table-cell;
+  vertical-align: middle;
+  width: 72px;
+}
+
+#workskin .pv6-av-ring > span {
+  display: block;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 2px;
+}
+
+#workskin .pv6-av-in {
+  display: block;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #000;
+  overflow: hidden;
+}
+
+#workskin .pv6-av-in img {
+  width: 64px;
+  height: 64px;
+  display: block;
+  border-radius: 50%;
+}
+
+#workskin .pv6-ig-stats {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .pv6-ig-stat {
+  display: inline-block;
+  text-align: center;
+  width: 30%;
+}
+
+#workskin .pv6-sn {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .pv6-sl {
+  display: block;
+  font-size: 9px;
+  color: #888;
+}
+
+#workskin .pv6-ig-bio {
+  display: block;
+  padding: 0 12px 4px;
+}
+
+#workskin .pv6-bn {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+#workskin .pv6-bs {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .pv6-ig-btns {
+  display: table;
+  width: 100%;
+  padding: 4px 12px 8px;
+}
+
+#workskin .pv6-ib {
+  display: table-cell;
+  text-align: center;
+  background: #1a1a1a;
+  border-radius: 7px;
+  padding: 5px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .pv6-ig-hls {
+  display: block;
+  padding: 2px 12px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#workskin .pv6-hl {
+  display: inline-block;
+  text-align: center;
+  margin-right: 10px;
+  vertical-align: top;
+  width: 58px;
+  white-space: normal;
+}
+
+#workskin .pv6-hl-r {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid #2a2a2a;
+  background: #0d0d0d;
+  text-align: center;
+  line-height: 52px;
+  font-size: 20px;
+  margin: 0 auto 3px;
+}
+
+#workskin .pv6-hl-l {
+  display: block;
+  font-size: 9px;
+  color: #bbb;
+}
+
+#workskin .pv6-ig-tabs {
+  display: table;
+  width: 100%;
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+  margin-bottom: 1px;
+}
+
+#workskin .pv6-it {
+  display: table-cell;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+#workskin .pv6-it-on {
+  color: #fff;
+  border-bottom: 1px solid #fff;
+}
+
+#workskin .pv6-ig-grid {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#workskin .pv6-ig-grid .pv6-th {
+  display: table-cell;
+  width: 33.33%;
+  height: 86px;
+  background: #0d0d0d;
+  overflow: hidden;
+  position: relative;
+  border-right: 1px solid #000;
+  vertical-align: top;
+}
+
+#workskin .pv6-ig-grid .pv6-th:last-child {
+  border-right: none;
+}
+
+#workskin .pv6-th img {
+  width: 100%;
+  height: 86px;
+  display: block;
+}
+
+#workskin .pv6-th-multi {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  font-size: 10px;
+  color: #fff;
+}
+
+#workskin .pv6-post {
+  background: #000;
+  color: #fff;
+  min-height: 530px;
+}
+
+#workskin .pv6-post-bar {
+  display: table;
+  width: 100%;
+  padding: 8px 12px;
+  border-bottom: 1px solid #111;
+  background: #000;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+#workskin .pv6-post-bar > * {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .pv6-post-bar-m {
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .pv6-post-bar-r {
+  width: 30px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .pv6-post-hd {
+  display: table;
+  width: 100%;
+  padding: 8px 10px;
+}
+
+#workskin .pv6-sm-ring {
+  display: table-cell;
+  vertical-align: middle;
+  width: 36px;
+}
+
+#workskin .pv6-sm-ring > span {
+  display: block;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 1.5px;
+}
+
+#workskin .pv6-sm-in {
+  display: block;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: #111;
+  border: 1.5px solid #000;
+  overflow: hidden;
+}
+
+#workskin .pv6-sm-in img {
+  width: 29px;
+  height: 29px;
+  display: block;
+  border-radius: 50%;
+}
+
+#workskin .pv6-post-ui {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .pv6-post-loc {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin details.pv6-slide > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+#workskin details.pv6-slide > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.pv6-slide[open] > summary {
+  display: none;
+}
+
+#workskin .pv6-car-img {
+  width: 100%;
+  display: block;
+  max-height: 265px;
+}
+
+#workskin .pv6-slide-hint {
+  text-align: center;
+  padding: 5px;
+  font-size: 10px;
+  color: #555;
+  background: #000;
+}
+
+#workskin .pv6-pa {
+  display: block;
+  padding: 8px 12px 4px;
+  font-size: 20px;
+  color: #fff;
+}
+
+#workskin .pv6-pl {
+  display: block;
+  padding: 2px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .pv6-pc {
+  display: block;
+  padding: 4px 12px 3px;
+  font-size: 12px;
+  color: #fff;
+  line-height: 1.65;
+}
+
+#workskin .pv6-pu {
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+#workskin .pv6-pt {
+  display: block;
+  padding: 0 12px 6px;
+  font-size: 9px;
+  color: #444;
+}
+
+#workskin details.pv6-expand > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 2px 12px 5px;
+  font-size: 10px;
+  color: #555;
+}
+
+#workskin details.pv6-expand > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .pv6-tr {
+  padding: 4px 12px 8px;
+  font-size: 11px;
+  color: #aaa;
+  font-style: italic;
+  line-height: 1.65;
+  border-top: 1px solid #0d0d0d;
+}
+
+#workskin .pv6-cm {
+  display: table;
+  width: 100%;
+  padding: 5px 12px;
+  border-bottom: 1px solid #080808;
+}
+
+#workskin .pv6-cm-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 22px;
+  font-size: 13px;
+}
+
+#workskin .pv6-cm-b {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 6px;
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .pv6-cm-u {
+  font-weight: 700;
+  color: #fff;
+  margin-right: 3px;
+}
+
+#workskin .pv6-cm-m {
+  display: block;
+  font-size: 9px;
+  color: #2a2a2a;
+  margin-top: 1px;
+}
+
+#workskin .pv6-lock-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.52);
+}
+
+#workskin .pv6-home-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.68);
+}
+
+#workskin .yk-wrap * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#workskin .yk-wrap {
+  width: 292px;
+  margin: 3em auto;
+  font-family: -apple-system,'Helvetica Neue',Arial,sans-serif;
+}
+
+#workskin .yk-shell {
+  background: #0d0d0d;
+  border-radius: 44px;
+  padding: 11px;
+  box-shadow: 0 0 0 2px #1e1e1e,0 0 0 9px #111,0 30px 70px rgba(0,0,0,.9);
+}
+
+#workskin .yk-notch {
+  display: block;
+  width: 80px;
+  height: 20px;
+  background: #000;
+  border-radius: 10px;
+  margin: 0 auto 2px;
+}
+
+#workskin details.yk-screen {
+  display: block;
+  background: #000;
+  border-radius: 32px;
+  overflow: hidden;
+}
+
+#workskin details.yk-screen > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+#workskin details.yk-screen > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.yk-screen[open] > summary {
+  display: none;
+}
+
+#workskin .yk-off {
+  height: 530px;
+  background: #000;
+  position: relative;
+  display: block;
+}
+
+#workskin .yk-off-bar {
+  display: block;
+  width: 36px;
+  height: 4px;
+  background: #141414;
+  border-radius: 2px;
+  margin: 0 auto 8px;
+  padding-top: 45%;
+}
+
+#workskin .yk-off-hint {
+  display: block;
+  text-align: center;
+  font-size: 9px;
+  color: #222;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  padding-top: 8px;
+}
+
+#workskin .yk-lock {
+  height: 530px;
+  position: relative;
+  overflow: hidden;
+  background: #000;
+}
+
+#workskin .yk-lock-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+#workskin .yk-lock-bg img {
+  width: 100%;
+  display: block;
+}
+
+#workskin .yk-lock-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,.48);
+}
+
+#workskin .yk-lock-ui {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+#workskin .yk-clock {
+  display: block;
+  text-align: center;
+  padding-top: 44px;
+}
+
+#workskin .yk-hm {
+  display: block;
+  font-size: 64px;
+  font-weight: 100;
+  color: #fff;
+  letter-spacing: -3px;
+  line-height: 1;
+}
+
+#workskin .yk-dt {
+  display: block;
+  text-align: center;
+  font-size: 11px;
+  color: rgba(255,255,255,.55);
+  margin-top: 3px;
+  letter-spacing: .07em;
+}
+
+#workskin .yk-nfs {
+  display: block;
+  padding: 14px 10px 0;
+}
+
+#workskin .yk-nf {
+  display: table;
+  width: 100%;
+  background: rgba(22,22,24,.9);
+  border-radius: 13px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+
+#workskin .yk-nf-ic {
+  display: table-cell;
+  vertical-align: middle;
+  width: 28px;
+  height: 26px;
+  border-radius: 7px;
+  text-align: center;
+  line-height: 26px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .yk-nf-b {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .yk-nf-r {
+  display: table;
+  width: 100%;
+  margin-bottom: 1px;
+}
+
+#workskin .yk-nf-app {
+  display: table-cell;
+  font-size: 9px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+#workskin .yk-nf-tm {
+  display: table-cell;
+  font-size: 9px;
+  color: #555;
+  text-align: right;
+}
+
+#workskin .yk-nf-title {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .yk-nf-msg {
+  display: block;
+  font-size: 10px;
+  color: #aaa;
+}
+
+#workskin .yk-swipe {
+  display: block;
+  text-align: center;
+  padding: 14px 0 18px;
+  font-size: 9px;
+  color: rgba(255,255,255,.28);
+  letter-spacing: .25em;
+  text-transform: uppercase;
+}
+
+#workskin .yk-home {
+  min-height: 530px;
+  position: relative;
+  overflow: hidden;
+}
+
+#workskin .yk-home-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+#workskin .yk-home-bg img {
+  width: 100%;
+  display: block;
+}
+
+#workskin .yk-home-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,.62);
+}
+
+#workskin .yk-home-ui {
+  position: relative;
+  z-index: 2;
+  padding: 30px 14px 16px;
+}
+
+#workskin .yk-home-time {
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255,255,255,.75);
+  margin-bottom: 26px;
+}
+
+#workskin .yk-app-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+#workskin .yk-ac {
+  display: table-cell;
+  width: 25%;
+  text-align: center;
+  vertical-align: top;
+}
+
+#workskin .yk-ai {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  background: rgba(255,255,255,.1);
+  margin: 0 auto 4px;
+  text-align: center;
+  line-height: 52px;
+  font-size: 22px;
+  color: rgba(255,255,255,.5);
+  position: relative;
+}
+
+#workskin .yk-al {
+  display: block;
+  font-size: 9px;
+  color: rgba(255,255,255,.65);
+  text-align: center;
+}
+
+#workskin .yk-app-naver {
+  background: #03c75a;
+  color: #fff;
+  font-weight: 900;
+}
+
+#workskin .yk-app-yt {
+  background: #ff0000;
+  color: #fff;
+}
+
+#workskin .yk-app-ig {
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  color: #fff;
+}
+
+#workskin .yk-app-mail {
+  background: #1a82ff;
+  color: #fff;
+}
+
+#workskin .yk-app-gallery {
+  background: #2c2c2e;
+  color: #fff;
+}
+
+#workskin .yk-badge {
+  display: block;
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ef4444;
+  font-size: 8px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  line-height: 18px;
+}
+
+#workskin .yk-bar {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 8px;
+  border-bottom: 1px solid #111;
+  background: #000;
+}
+
+#workskin .yk-bar > * {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .yk-bar-m {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .yk-bar-r {
+  width: 30px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .yk-chk {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 13px;
+  font-size: 8px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+#workskin .yk-ig {
+  background: #000;
+  color: #fff;
+}
+
+#workskin .yk-ig-prof {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 6px;
+}
+
+#workskin .yk-av-ring {
+  display: table-cell;
+  vertical-align: middle;
+  width: 72px;
+}
+
+#workskin .yk-av-ring > span {
+  display: block;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 2px;
+}
+
+#workskin .yk-av-in {
+  display: block;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #000;
+  overflow: hidden;
+}
+
+#workskin .yk-av-in img {
+  width: 64px;
+  height: 64px;
+  display: block;
+  border-radius: 50%;
+}
+
+#workskin .yk-ig-stats {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .yk-ig-stat {
+  display: inline-block;
+  text-align: center;
+  width: 30%;
+}
+
+#workskin .yk-sn {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .yk-sl {
+  display: block;
+  font-size: 9px;
+  color: #888;
+}
+
+#workskin .yk-ig-bio {
+  display: block;
+  padding: 0 12px 4px;
+}
+
+#workskin .yk-bn {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+#workskin .yk-bs {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .yk-ig-btns {
+  display: table;
+  width: 100%;
+  padding: 4px 12px 8px;
+}
+
+#workskin .yk-ib {
+  display: table-cell;
+  text-align: center;
+  background: #1a1a1a;
+  border-radius: 7px;
+  padding: 5px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .yk-ig-hls {
+  display: block;
+  padding: 2px 12px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#workskin .yk-hl {
+  display: inline-block;
+  text-align: center;
+  margin-right: 10px;
+  vertical-align: top;
+  width: 58px;
+  white-space: normal;
+}
+
+#workskin .yk-hl-r {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid #2a2a2a;
+  background: #0d0d0d;
+  text-align: center;
+  line-height: 52px;
+  font-size: 20px;
+  margin: 0 auto 3px;
+}
+
+#workskin .yk-hl-l {
+  display: block;
+  font-size: 9px;
+  color: #bbb;
+}
+
+#workskin .yk-ig-tabs {
+  display: table;
+  width: 100%;
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+  margin-bottom: 1px;
+}
+
+#workskin .yk-it {
+  display: table-cell;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+#workskin .yk-it-on {
+  color: #fff;
+  border-bottom: 1px solid #fff;
+}
+
+#workskin .yk-ig-grid {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#workskin .yk-ig-grid .yk-th {
+  display: table-cell;
+  width: 33.33%;
+  height: 86px;
+  background: #0d0d0d;
+  overflow: hidden;
+  position: relative;
+  border-right: 1px solid #000;
+  vertical-align: top;
+}
+
+#workskin .yk-ig-grid .yk-th:last-child {
+  border-right: none;
+}
+
+#workskin .yk-th img {
+  width: 100%;
+  height: 86px;
+  display: block;
+}
+
+#workskin .yk-th-multi {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  font-size: 10px;
+  color: #fff;
+}
+
+#workskin .yk-post {
+  background: #000;
+  color: #fff;
+}
+
+#workskin .yk-post-hd {
+  display: table;
+  width: 100%;
+  padding: 8px 10px;
+}
+
+#workskin .yk-sm-ring {
+  display: table-cell;
+  vertical-align: middle;
+  width: 36px;
+}
+
+#workskin .yk-sm-ring > span {
+  display: block;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 1.5px;
+}
+
+#workskin .yk-sm-in {
+  display: block;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: #111;
+  border: 1.5px solid #000;
+  overflow: hidden;
+}
+
+#workskin .yk-sm-in img {
+  width: 29px;
+  height: 29px;
+  display: block;
+  border-radius: 50%;
+}
+
+#workskin .yk-post-ui {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .yk-post-loc {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .yk-post-more {
+  display: table-cell;
+  vertical-align: middle;
+  width: 30px;
+  text-align: right;
+  font-size: 16px;
+  color: #fff;
+}
+
+#workskin details.yk-slide > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+#workskin details.yk-slide > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.yk-slide[open] > summary {
+  display: none;
+}
+
+#workskin .yk-car-img {
+  width: 100%;
+  display: block;
+  max-height: 265px;
+}
+
+#workskin .yk-slide-hint {
+  text-align: center;
+  padding: 5px;
+  font-size: 10px;
+  color: #3897f0;
+  background: #000;
+}
+
+#workskin .yk-pa {
+  display: block;
+  padding: 8px 12px 4px;
+  font-size: 20px;
+  color: #fff;
+}
+
+#workskin .yk-pl {
+  display: block;
+  padding: 2px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .yk-pc {
+  display: block;
+  padding: 4px 12px 3px;
+  font-size: 12px;
+  color: #fff;
+  line-height: 1.65;
+}
+
+#workskin .yk-pu {
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+#workskin .yk-pt {
+  display: block;
+  padding: 0 12px 6px;
+  font-size: 9px;
+  color: #444;
+}
+
+#workskin details.yk-expand > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 2px 12px 5px;
+  font-size: 10px;
+  color: #3897f0;
+}
+
+#workskin details.yk-expand > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .yk-tr {
+  padding: 4px 12px 8px;
+  font-size: 11px;
+  color: #aaa;
+  font-style: italic;
+  line-height: 1.65;
+  border-top: 1px solid #0d0d0d;
+}
+
+#workskin details.yk-more > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 3px 12px 5px;
+  font-size: 10px;
+  color: #555;
+}
+
+#workskin details.yk-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .yk-cm {
+  display: table;
+  width: 100%;
+  padding: 5px 12px;
+  border-bottom: 1px solid #080808;
+}
+
+#workskin .yk-cm-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 22px;
+  font-size: 13px;
+}
+
+#workskin .yk-cm-b {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 6px;
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .yk-cm-u {
+  font-weight: 700;
+  color: #fff;
+  margin-right: 3px;
+}
+
+#workskin .yk-cm-m {
+  display: block;
+  font-size: 9px;
+  color: #2a2a2a;
+  margin-top: 1px;
+}
+</style>
+</head>
+<body>
+<div id="workskin">
+<p> </p>
+
+<p>The smell of coffee and hairspray, which was usually the scent of his day-to-day routine, turned into something revolting. Yoongi tightened his jaw as he felt a sudden gurgling sensation in his stomach just before he stepped onto the stage in the States. He told himself it was the food, blaming the previous night's dinner as he desperately searched for a bottle of water. But as his hands trembled slightly, a part of his omega instinct, the one that was seldom proven wrong, began to whisper something that the exhaustion of the Arirang tour was unable to suppress.</p><div class="ws-timestamp">
+
+<p>———————————————————————————</p></div>
+
+<p><strong>Part 1: The secret's early days (May — USA)</strong></p>
+
+<p>The air conditioning didn't help much when his body decided to stop cooperating. Yoongi stood for a moment leaning against the metal wall in the corridor as he tried to stop the world from spinning after a soundcheck that, in principle, should have been an easy task. It wasn't the usual touring fatigue; it was a heaviness that weighed down on his legs and made him feel as though he'd gained a huge amount of pounds. The smell of coffee wafting from the catering area repulsed him in a way it never had before, and the scent of hairspray lingering in the dressing room, both of which had always been part of his daily routine, now twisted his stomach viciously. "It's the food," he told himself quickly, blaming the typically greasy and heavy North American cuisine. His closest staff members noticed his discomfort and were quick to hand him cold towels and a bottle of water. They kept a constant watch to ensure he didn't get worse, while assuming it was just a simple case of food poisoning.</p><div class="ws-block"><div class="ph-wrap"><div class="ph-shell"><div class="ph-notch"></div><div class="ph-screen"><div class="ph-status">
+
+<p><span class="ph-status-l">9:14</span><span class="ph-status-r">▲ ☁ ●●●</span></p></div><div class="ph-view"><div class="ph-x-header">
+
+<p><span class="ph-x-header-l"><span class="ph-x-header-title">For You</span></span><span class="ph-x-header-r">Apr–May 2026</span></p></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">ka</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">kat</span><span class="ph-tweet-handle"> @kookyun · Fan account</span></span><span class="ph-tweet-meta-r">Apr 9</span></p></div><div class="ph-tweet-text">
+
+<p>yoongi in another oversized hoodie at soundcheck 😭 he's been wearing the baggiest things this whole tour. comfort era king <span class="x-post-tag">#BTS #ArirangTour</span></p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 12.4K</span><span class="ph-tweet-stat">↻ 3.1K</span><span class="ph-tweet-stat">💬 487</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">mi</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">mimi ★</span><span class="ph-tweet-handle"> @jimintopera</span></span><span class="ph-tweet-meta-r">Apr 11</span></p></div><div class="ph-tweet-text">
+
+<p>yoongi looks so tired lately but still giving his whole heart on stage. the man is built different. take care of yourself please 🙏 <span class="x-post-tag">#SUGA #ArirangTour</span></p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 8.7K</span><span class="ph-tweet-stat">↻ 2.2K</span><span class="ph-tweet-stat">💬 301</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">iv</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">ivy | AUs</span><span class="ph-tweet-handle"> @milfyoonie</span></span><span class="ph-tweet-meta-r">Apr 21</span></p></div><div class="ph-tweet-text">
+
+<p>I'm so glad yoongi permanently looks like a pregnant omega 🙏🙏</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 260</span><span class="ph-tweet-stat">↻ 37</span><span class="ph-tweet-stat">2,096 views</span></p></div></div></div></div></div></div></div>
+
+<p>Seizing the opportunity while traveling to Stanford, Yoongi opted to have a check-up with the team's personal physician, the one who would be looking after them for the rest of their world tour. As everyone was already aware that he was experiencing some stomach discomfort, his visit didn't raise alarm bells. He expected to be given a couple of acid-relieving and vitamin supplements, along with some dietary advice, and then he would be able to carry on with the tour schedule. However, the doctor's quietness after reviewing the test results gave him an initial sense of despair. When he heard the results, he felt as if the ground beneath him was sinking. Regardless, the doctor told him that they needed to run additional tests to be certain, though it was unlikely that the outcome would differ from their current assumptions. Yoongi stared into the doctor's eyes, trying to process the fact that, whilst he was preparing to rap in front of thousands of people, his body was busy beginning to form a new life.</p>
+
+<p>Through the door, he could hear the familiar sounds: Jungkook laughing heartily at something Jimin had said, and Namjoon's voice sorting out the schedule with the manager. A knot of anxiety rose in his throat. He knew full well that if he told them now, the group's protective instincts would make a mess. Namjoon, in his role as leader and main Alpha, would panic and want to cancel the tour dates or send them back to Korea out of fear that the stress of performing might lead to a miscarriage. "This stays between us. Don't say a word… I'll handle it when I'm ready," he instructed the doctor as he gripped his pants with both fists. He decided he would endure it, that he would hide his sickness behind a facade of work-related exhaustion, and that he would protect his cub on his own until the gestation period was stable enough and no one might force him to step off the stage.</p>
+
+<p>He felt as though he was going to throw up again, but he swallowed it down and tucked in his loose-fitting jumper; he stepped out into the corridor with his customary nonchalant expression as he hid the growing secret inside his stomach.</p><div class="ws-timestamp">
+
+<p>———————————————————————————</p></div>
+
+<p><strong>Part 2: A secret is uncovered (June to September — Europe and North America again)</strong></p>
+
+<p>As soon as they set foot on European soil in June, Yoongi felt his body come back to life. The most critical weeks were over, and after a quick check-up before the shows in Madrid, the doctor confirmed that the baby was healthy and safe. He could no longer keep it a secret from his six alphas that surrounded him day and night. He took the opportunity of a peaceful dinner at the hotel, while everyone was calm and relaxed, and dropped the explosive news in one go. The following seconds of silence felt absurd; Namjoon nearly choked with his drink and Jungkook stopped mid-bite, staring at him with his big eyes wide open.</p>
+
+<p>Once they'd taken it all in, chaos broke out at the table. They bombarded him with all sorts of questions: "Why didn't you tell us sooner?", "Are you sure you're okay?", "What can we do to help?". Yoongi had to put them in their seats right away because the pack's overprotectiveness was now at full throttle. They wanted to contact the manager to cancel the dance rehearsals and they even offered to carry his handbag to spare him any effort. Yoongi made it clear to them, in such a firm manner that none of them had the nerve to object; he was determined to finish the tour as planned and he didn't want to be treated as if he wasn't capable of handling the situation. On the inside, he felt great relief it was no longer a secret.</p>
+
+<p>By the end of June, the nausea had finally eased off, but he began to find that his stage trousers were now a little tighter around the waist. It was nothing to be concerned about, but he was starting to realise that he could no longer keep his body hidden for much longer. At the shows in London and Paris, he found himself seeking eye contact with the members more often, searching for the reassurance that only they could give him when he felt a sudden twinge or a wave of dizziness just before the show.</p>
+
+<p>In July, whilst touring the remaining parts of Europe, Yoongi's bump went from being a hint to becoming a full-blown reality. It was no longer just the feeling of being bloated; his belly was round and firm, showing a shape that he could no longer hide with loose-fitting shirts, like he had been doing at tour's early stages. He had to approach costume team staff to get him a few extra-large hoodies and some loose linen shirts, hoping to fool the fans and cameras that always seemed to be following him.</p><div class="ws-block"><div class="ph-wrap"><div class="ph-shell"><div class="ph-notch"></div><div class="ph-screen"><div class="ph-status">
+
+<p><span class="ph-status-l">9:14</span><span class="ph-status-r">▲ ☁ ●●●</span></p></div><div class="ph-view"><div class="ph-x-header">
+
+<p><span class="ph-x-header-l"><span class="ph-x-header-title">Trending</span></span><span class="ph-x-header-r">Apr–May 2026</span></p></div><div class="ph-x-pills">
+
+<p><span class="ph-x-pill"></span><span class="ph-x-pill">Trending:</span><span class="ph-x-pill">yoongi pregnant omega</span><span class="ph-x-pill hot">#ArirangTour</span><span class="ph-x-pill">yoongi bump</span></p></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">ka</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">kat</span><span class="ph-tweet-handle"> @kookyun · Fan account</span></span><span class="ph-tweet-meta-r">6:29 PM · Apr 26</span></p></div><div class="ph-tweet-text">
+
+<p>Yoongi is pregnant , CANCEL THE TOUR</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 45K</span><span class="ph-tweet-stat">↻ 7.5K</span><span class="ph-tweet-stat">💬 210</span><span class="ph-tweet-stat">504K views</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">ka</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">kat</span><span class="ph-tweet-handle"> @kookyun · Apr 26</span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>"Who's the father" the guy who has been calling himself dad nowadays 😭</p></div><div class="ph-tweet-quote"><div class="ph-tweet-quote-name">
+
+<p>rkive · Tatsuro Yamashita - Kiska</p></div><div class="ph-tweet-quote-text">
+
+<p>rkive Dad is having a hard time...</p></div></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 19.2K</span><span class="ph-tweet-stat">↻ 1.9K</span><span class="ph-tweet-stat">💬 88</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">nv</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">nvm⁷</span><span class="ph-tweet-handle"> @nevermined17</span></span><span class="ph-tweet-meta-r">6:40 PM · Apr 26</span></p></div><div class="ph-tweet-text">
+
+<p>Is yoongi's use of children's songs in all his stories and posts his way of telling us he is in fact pregnant? ••</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 1.3K</span><span class="ph-tweet-stat">↻ 129</span><span class="ph-tweet-stat">18.1K views</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">aa</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">..·`ξ♡3¸·-</span><span class="ph-tweet-handle"> @aarotic_ace</span></span><span class="ph-tweet-meta-r">3:22 PM · Apr 26</span></p></div><div class="ph-tweet-text">
+
+<p>Never stop with the yoongi the pregnant omega allegations pls I love it all</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 1</span><span class="ph-tweet-stat">58 views</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">ve</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">vee⁷ 🎸 · Parody</span><span class="ph-tweet-handle"> @uarmybrry</span></span><span class="ph-tweet-meta-r">4:29 AM · Apr 28</span></p></div><div class="ph-tweet-text">
+
+<p>THIS AINT FUNNY ANYMORE.. YOONGI IS PREGNANT. BIGHIT GIVE YOONGI A HUGE RAISE</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 9.1K</span><span class="ph-tweet-stat">↻ 1.1K</span><span class="ph-tweet-stat">84.1K views</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">mi</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">mimi ★</span><span class="ph-tweet-handle"> @jimintopera · Translated from Spanish</span></span><span class="ph-tweet-meta-r">9:46 PM · May 3</span></p></div><div class="ph-tweet-text">
+
+<p>I hope they're paying him triple for making him work while pregnant</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 45K</span><span class="ph-tweet-stat">↻ 6.9K</span><span class="ph-tweet-stat">319.7K views</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">ya</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">yaz⁷</span><span class="ph-tweet-handle"> @sgmin_seven</span></span><span class="ph-tweet-meta-r">8:53 PM · May 3</span></p></div><div class="ph-tweet-text">
+
+<p>yoongi never beating that pregnant allegation 😭😭😭😭</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 493</span><span class="ph-tweet-stat">↻ 61</span><span class="ph-tweet-stat">3,760 views</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">mi</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">mimi⁷ #1 flat jhope liker</span><span class="ph-tweet-handle"> @darinemavie</span></span><span class="ph-tweet-meta-r">1:19 PM · May 12</span></p></div><div class="ph-tweet-text">
+
+<p>the belly and nipple peeping... he's PREG</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 309</span><span class="ph-tweet-stat">↻ 36</span><span class="ph-tweet-stat">4,612 views</span></p></div></div></div></div></div></div></div>
+
+<p>He started to get tired much faster during demanding dance moves. Instead of jumping with his regular enthusiasm, he would search for places to put his feet to support, or he would just stay a step behind, letting the rest of the dance line make up for his lack of energy. The members looked after him with remarkable teamwork: there was always someone close by in case he stumbled or needed a moment to catch his breath. Jungkook seemed to have become his shadow in this regard, as he was always ready to hand him a drink or offer a helping hand on his lower back when they thought no one was watching.</p>
+
+<p>Unfortunately, July's scorching hot weather in cities didn't help. Yoongi couldn't stand the thought of having multiple layers of clothing to hide his pregnancy, but he'd rather sweat buckets than let a picture of his stomach reveal the secret he and his partner were keeping to themselves. The band's medical assistant ended up becoming a close friend. He'd check on Yoongi after every show to ensure that tour stress wasn't taking its toll in the womb. By now, Yoongi could feel the baby moving inside him, which would often distract him mid-song and make him smile, leaving everyone else wondering the reason behind it.</p>
+
+<p>When they returned to North America in August for the shows at MetLife and Toronto, the secret was nearly out. Yoongi was about four and a half months pregnant, and the bump was noticeable enough that even the baggiest hoodies were starting to feel tight. It was during this month that the first high-quality photos taken by fans began trending on Twitter and TikTok. Threads titled "Yoongi is eating really well on this tour" went wild on social media and were packed with pictures of his fuller cheeks and a different glow to his face, which ARMY attributed to the joy of the tour.</p>
+
+<p>Those joking posts stating that Yoongi was pregnant due to his manner of standing went trending more than once. Fans joked about it all the time, sharing funny posts and theories, but nobody actually was serious about it. The fandom's overall take was that Yoongi always put on weight during tours because he liked to try the local food, something he'd mentioned countless times before. "Let him enjoy his food," fans would say, whilst Yoongi sat on his hotel bed in Chicago, stroking his belly, unable to flatten the bulge no matter his efforts. It was almost ironically funny for him to read those comments. On a certain note, it amused him that the truth was right there, in plain sight of millions of people, and yet no one could fully see it. Then again, he felt a rising pressure; it was becoming increasingly difficult for him to move freely, and the fear of an accident onstage kept running through the back of his mind. Namjoon and the rest no longer hid their concern backstage, staring at him with anxious eyes every time Yoongi tried to make a jarring step, but he remained resolute: he would reach Argentina before the world knew the truth.</p>
+
+<p>September was the most challenging month in terms of practicalities. At nearly six months pregnant, Yoongi's body was no longer functioning as it used to. During the dates in Los Angeles, the exhaustion was such that he spent almost all his free time sleeping or resting with his limbs stretched out. The multi-layered outfits he wore already seemed questionable enough even to the most casual observer, and security staff had specific strict orders not to let anyone get too close with cameras at airports. The secret was becoming a heavy burden, both physically and mentally.</p>
+
+<p>The band members were on edge. They no longer just looked after him on stage; they would take turns sleeping next to him in hotel rooms, making sure he ate healthily and didn't burn himself out by staying up late. There were daily discussions about when to make the announcement; the agency was pushing to release the statement before someone leaked a revealing photo, but Yoongi wanted to wait until the very last possible moment. He wanted to arrive in South America again and know that he had achieved the unthinkable: safeguarding his privacy for almost the entire world tour.</p><div class="ws-block"><div class="ph-wrap"><div class="ph-shell"><div class="ph-notch"></div><div class="ph-screen"><div class="ph-status">
+
+<p><span class="ph-status-l">11:03</span><span class="ph-status-r">▲ ☁ ●●●</span></p></div><div class="ph-view"><div class="ph-x-header">
+
+<p><span class="ph-x-header-l"><span class="ph-x-header-title">Search: "SUGA airport"</span></span><span class="ph-x-header-r">Sep 2026</span></p></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">ar</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">army dispatch</span><span class="ph-tweet-handle"> @armydispatch_</span></span><span class="ph-tweet-meta-r">Sep 3</span></p></div><div class="ph-tweet-text">
+
+<p>yoongi at LAX today. security was extremely tight. no cameras allowed close. you can barely see anything through the crowd of staff they had around him 👀</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 34.2K</span><span class="ph-tweet-stat">↻ 18.7K</span><span class="ph-tweet-stat">💬 2.3K</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">ta</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">tannie⁷</span><span class="ph-tweet-handle"> @tanniebear97</span></span><span class="ph-tweet-meta-r">Sep 3</span></p></div><div class="ph-tweet-text">
+
+<p>the way namjoon physically put himself between yoongi and every single camera at the airport. not the normal BTS security behavior. something is going on. <span class="x-post-tag">#SUGA</span></p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 67.9K</span><span class="ph-tweet-stat">↻ 41.2K</span><span class="ph-tweet-stat">💬 5.6K</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">so</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">softminimalist</span><span class="ph-tweet-handle"> @softminimalist_</span></span><span class="ph-tweet-meta-r">Aug 30</span></p></div><div class="ph-tweet-text">
+
+<p>okay im going to say it: compare yoongi's silhouette from goyang to metlife. the hoodies aren't "fashion choices". the profile is different. I'm not saying anything. I'm just saying.</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 89.4K</span><span class="ph-tweet-stat">↻ 52.1K</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">re</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name"></span><span class="ph-tweet-handle"> </span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>stop stop stop stop stop. don't do this to me.</p></div><div class="ph-tweet-stats"></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">re</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name"></span><span class="ph-tweet-handle"> </span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>bighit give yoongi a raise and also tell us what's going on 😭</p></div><div class="ph-tweet-stats"></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">ha</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">notarmy2016</span><span class="ph-tweet-handle"> @notarmy2016</span></span><span class="ph-tweet-meta-r">Sep 5</span></p></div><div class="ph-tweet-text">
+
+<p>the company is exploiting him. whether or not he "chose" this, no label should allow a pregnant person to keep touring. this is disgusting.</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 3.2K</span><span class="ph-tweet-stat">↻ 1.9K</span><span class="ph-tweet-stat">💬 892</span></p></div></div><div class="ph-tweet-deleted">
+
+<p>This post is no longer available.</p></div><div class="ph-tweet-deleted">
+
+<p>This post is no longer available.</p></div><details class="ph ph-quotes"><summary>Show thread: "the outfits aren't fashion" · 847 replies</summary><div class="ph-quotes-inner"><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">so</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">softminimalist</span><span class="ph-tweet-handle"> @softminimalist_</span></span><span class="ph-tweet-meta-r">Aug 30</span></p></div><div class="ph-tweet-text">
+
+<p>okay im going to say it: compare yoongi's silhouette from goyang to metlife. the hoodies aren't "fashion choices". the profile is different. I'm not saying anything. I'm just saying.</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 89.4K</span><span class="ph-tweet-stat">↻ 52.1K</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">re</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name"></span><span class="ph-tweet-handle"> </span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>stop stop stop stop stop. don't do this to me.</p></div><div class="ph-tweet-stats"></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">re</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name"></span><span class="ph-tweet-handle"> </span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>bighit give yoongi a raise and also tell us what's going on 😭</p></div><div class="ph-tweet-stats"></div></div></div></details></div></div></div></div></div>
+
+<p>By the end of September, Yoongi could already feel the baby kicking with amazing strength whenever the stadium music started playing. It was as if the baby wanted to be part of the show too. He'd look in the mirror before going up on stage and could barely recognise himself with that round and obvious pregnancy bulge, but he'd pull his huge sweatshirt one last time and walk out onto the hall with his signature calm demeanour. Stepping onto Latino soil gave him hope that he was capable of anything if he set his mind to it. But he was also aware that Argentina would be the turning point and the place where he would finally stop hiding and let ARMY in on his new circumstances.</p><div class="ws-timestamp">
+
+<p>———————————————————————————</p></div>
+
+<p><strong>Part 3: The Announcement (October — Argentina)</strong></p>
+
+<p>Just before the plane landed in Buenos Aires, the world received the news that changed it all:</p><div class="ws-block"><div class="ph-wrap"><div class="ph-shell"><div class="ph-notch"></div><div class="ph-screen"><div class="ph-status">
+
+<p><span class="ph-status-l">10:20</span><span class="ph-status-r">▲ ☁ ●●●</span></p></div><div class="ph-view"><div class="wv-app"><div class="wv-app-header"><div class="wv-app-header-left">
+
+<p><span class="wv-app-logo">w</span><span class="wv-app-brand">BTS</span></p></div></div><div class="wv-app-tabs">
+
+<p><span class="wv-app-tab">Highlight</span><br />
+<span class="wv-app-tab">Fan</span><br />
+<span class="wv-app-tab">Artist</span><br />
+<span class="wv-app-tab">Media</span><br />
+<span class="wv-app-tab active">Notice</span></p></div><div class="wv-notice-list"><div class="wv-notice-row"><div class="wv-notice-row-title main">
+
+<p>[NOTICE] Regarding SUGA's Health and Participation in BTS WORLD TOUR 'ARIRANG' 🔴</p></div><div class="wv-notice-row-date">
+
+<p>2026.10.20</p></div></div><div class="wv-notice-row"><div class="wv-notice-row-title">
+
+<p>[NOTICE] BTS WORLD TOUR 'ARIRANG' IN BUENOS AIRES – On-Site Information</p></div><div class="wv-notice-row-date">
+
+<p>2026.10.18</p></div></div><div class="wv-notice-row"><div class="wv-notice-row-title">
+
+<p>[NOTICE] BTS WORLD TOUR 'ARIRANG' IN LOS ANGELES – Final Show Recap</p></div><div class="wv-notice-row-date">
+
+<p>2026.09.05</p></div></div><div class="wv-notice-row"><div class="wv-notice-row-title">
+
+<p>[NOTICE] BTS WORLD TOUR 'ARIRANG' – Official Merchandise On-Site Sales</p></div><div class="wv-notice-row-date">
+
+<p>2026.08.30</p></div></div></div><details class="ws-toggle"><summary>Read full notice ▸</summary><div class="wv-detail"><div class="wv-detail-back">
+
+<p>← Notice</p></div><div class="wv-detail-tag">
+
+<p>NOTICE</p></div><div class="wv-detail-title">
+
+<p>[NOTICE] Regarding SUGA's Health and Participation in BTS WORLD TOUR 'ARIRANG'</p></div><div class="wv-detail-date">
+
+<p>Oct 20, 12:00</p></div><div class="wv-detail-body">
+
+<p>Hello.<br />
+This is BIGHIT MUSIC.</p>
+
+<p>We would like to share important news regarding the health of our artist SUGA and his participation in the upcoming tour dates in South America and Asia.</p>
+
+<p>It has been confirmed that SUGA is currently in his sixth month of pregnancy (late second trimester). As the group's Main Pack Omega, his well-being and that of the cub are our utmost priority.</p><div class="wv-detail-section">
+
+<p>[Upcoming Show Adjustments]</p></div><div class="wv-detail-bullet">
+
+<p><span class="wv-detail-arr">►</span>Continuity of tour: SUGA has expressed his firm intention to complete the scheduled tour dates.</p></div><div class="wv-detail-bullet">
+
+<p><span class="wv-detail-arr">►</span>Movement restriction: On-stage performance will be limited to minimize physical risk.</p></div><div class="wv-detail-bullet">
+
+<p><span class="wv-detail-arr">►</span>Choreographic adjustments: Group performances have been modified to ensure the artist's safety.</p></div><div class="wv-detail-bullet">
+
+<p><span class="wv-detail-arr">►</span>Medical oversight: A specialized Omega Health team will accompany the crew through Argentina, Brazil, and Asia.</p></div><div class="wv-detail-note">
+
+<p><span class="wv-detail-note-sym">✽</span> We ask ARMY for their kind understanding and continuous support.<br />
+<span class="wv-detail-note-sym">✽</span> The love of the fans serves as a strong pillar of support for our artists and their future child.</p></div><div class="wv-detail-thanks">
+
+<p>Thank you.</p></div></div></div></details></div></div></div></div></div></div>
+
+<p>The official statement was released a couple of hours before they were due to land. Inside the plane, the mood was a mix of relief and sheer tension. Yoongi stared at his phone screen, watching as the official report announced to the world that he was six months pregnant; finally, the secret he'd kept locked away at Stanford was no longer his alone. The rest of the members couldn't stop fidgeting in their seats. They kept checking on social media and talking quietly amongst themselves. Namjoon was sitting next to him with his eyes fixed on the window with a serious looking face. You could see the weariness of having carried the weight of this secret for months, knowing that from that moment on, every step they took in Argentina would be closely followed.</p><div class="ws-block"><div class="ph-wrap"><div class="ph-shell"><div class="ph-notch"></div><div class="ph-screen"><div class="ph-status">
+
+<p><span class="ph-status-l">2:47</span><span class="ph-status-r">▲ ☁ ●●●</span></p></div><div class="ph-view"><div class="ph-x-header">
+
+<p><span class="ph-x-header-l"><span class="ph-x-header-title">#ProtectSuga</span></span><span class="ph-x-header-r">trending · 1.2M posts</span></p></div><div class="ph-x-pills">
+
+<p><span class="ph-x-pill"></span><span class="ph-x-pill">#ProtectSuga</span><span class="ph-x-pill hot">#SUGA_WeAreWithYou</span><span class="ph-x-pill hot">#BTSArgentina</span><span class="ph-x-pill">#ArirangTour</span></p></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">LV</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">lovebts.world</span><span class="ph-tweet-handle"> @lovebts_world</span></span><span class="ph-tweet-meta-r">2m</span></p></div><div class="ph-tweet-text">
+
+<p>BIGHIT just dropped the notice. yoongi has been six months pregnant this entire tour. SIX MONTHS. performing, touring, flying across continents. and he's still going to perform in argentina starting the 21st. i don't know whether to cry or scream. <span class="x-post-tag">#ProtectSuga</span></p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 312K</span><span class="ph-tweet-stat">↻ 178K</span><span class="ph-tweet-stat">💬 24K</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">PB</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">purple.bangtan</span><span class="ph-tweet-handle"> @purplebangtan</span></span><span class="ph-tweet-meta-r">6m</span></p></div><div class="ph-tweet-text">
+
+<p>going back to every "yoongi looks tired" comment from the past months and realizing we had no idea what he was actually carrying. literally and figuratively. <span class="x-post-tag">#SUGA_WeAreWithYou</span></p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 204K</span><span class="ph-tweet-stat">↻ 119K</span><span class="ph-tweet-stat">💬 18K</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">AR</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">armyargentina</span><span class="ph-tweet-handle"> @armyarg_oficial</span></span><span class="ph-tweet-meta-r">11m</span></p></div><div class="ph-tweet-text">
+
+<p>tenemos entrada para el 21. ahora que leímos el comunicado no sabemos si llorar o qué. vamos a recibir a yoongi con todo el amor del mundo. argentina te cuida <span class="x-post-tag">#BTSArgentina</span> <span class="x-post-tag">#ProtectSuga</span></p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 98K</span><span class="ph-tweet-stat">↻ 67K</span><span class="ph-tweet-stat">💬 9K</span></p></div></div><div class="ph-x-divider">
+
+<p>Old posts · aged differently</p></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">ka</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">kat</span><span class="ph-tweet-handle"> @kookyun · Apr 26</span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>Yoongi is pregnant , CANCEL THE TOUR</p></div><div class="ph-tweet-quote"><div class="ph-tweet-quote-name">
+
+<p>Quote from @armydispatch_ · now</p></div><div class="ph-tweet-quote-text">
+
+<p>SHE KNEW. SHE KNEW IN APRIL. CANCEL THE TOUR SHE SAID.</p></div></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 847K</span><span class="ph-tweet-stat">↻ 420K</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">?</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name"></span><span class="ph-tweet-handle"> </span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>THEY KNEW. WE KNEW. WE WERE RIGHT AND SAID NOTHING BECAUSE WE THOUGHT WE WERE JOKING.</p></div><div class="ph-tweet-stats"></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">?</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name"></span><span class="ph-tweet-handle"> </span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>this tweet from april aged SO well I can't breathe</p></div><div class="ph-tweet-stats"></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">?</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name"></span><span class="ph-tweet-handle"> </span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>the fandom LITERALLY called it and dismissed it as a meme I'm ill</p></div><div class="ph-tweet-stats"></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">ha</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">notarmy2016</span><span class="ph-tweet-handle"> @notarmy2016</span></span><span class="ph-tweet-meta-r">now</span></p></div><div class="ph-tweet-text">
+
+<p>I said it months ago: no artist should be performing through a pregnancy. this is on HYBE. this is labor exploitation. I don't care if he "chose" it.</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 14.2K</span><span class="ph-tweet-stat">↻ 8.9K</span><span class="ph-tweet-stat">💬 3.4K</span></p></div></div><details class="ph ph-quotes"><summary>See 847 quote posts ▸</summary><div class="ph-quotes-inner"><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">?</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name"></span><span class="ph-tweet-handle"> </span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>THEY KNEW. WE KNEW. WE WERE RIGHT AND SAID NOTHING BECAUSE WE THOUGHT WE WERE JOKING.</p></div><div class="ph-tweet-stats"></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">?</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name"></span><span class="ph-tweet-handle"> </span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>this tweet from april aged SO well I can't breathe</p></div><div class="ph-tweet-stats"></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">?</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name"></span><span class="ph-tweet-handle"> </span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>the fandom LITERALLY called it and dismissed it as a meme I'm ill</p></div><div class="ph-tweet-stats"></div></div></div></details></div></div></div></div></div>
+
+<p>When the plane's wheels touched down on the runway at Ezeiza on the 18th of October, Yoongi felt a twist in his guts, and it had nothing to do with travel sickness. As the doors opened, the din of the media and airport security gave them their first jolt of reality. The crew moved with instinctive synchronisation: they surrounded Yoongi, forming a human shield and sticking their arms out so that no camera could invade his personal space. Namjoon led the way in front, carrying himself with a seriousness befitting his role as a leader, keeping a steady grasp on Yoongi's hand to guide him. The Main Pack Omega no longer needed to hide beneath layers of clothing; for the first time, he let his belly show as he walked towards the bulletproof vans. He could feel the weight of countless eyes upon him.</p><div class="ws-timestamp">
+
+<p>———————————————————————————</p></div>
+
+<p><strong>Part 4: «Louder Than Bombs»</strong></p>
+
+<p>It was October 21st, and the Estadio Único looked as though it was about to collapse even before the show had started. Yoongi was backstage, feeling the floor vibrate as the crowd chanted their names. When they finally came out, the energy hit him hard; international artists always said that Argentine audiences were something else, but experiencing it six months into his pregnancy was on another level. He forgot about the dizziness and the heaviness of his stomach. The adrenaline clouded his judgement and he ended up jumping around, racing across the stage and getting caught up in that massive 'pogo' that you only see in Argentina. The climax came when the lights dimmed and the opening chords of "Louder Than Bombs" began. The stadium fell into a deathly silence for a split second before erupting in screams; it was the first time in their entire career that they'd performed it live.</p><div class="ws-block"><div class="ph-wrap"><div class="ph-shell"><div class="ph-notch"></div><div class="ph-screen"><div class="ph-status">
+
+<p><span class="ph-status-l">21:03</span><span class="ph-status-r">▲ ☁ ●●●</span></p></div><div class="ph-view"><div class="ph-x-header">
+
+<p><span class="ph-x-header-l"><span class="ph-x-header-title">LIVE: #BTSArgentina</span><span class="ph-x-live"> ● LIVE</span></span><span class="ph-x-header-r"></span></p></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">ar</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">armyarg_oficial</span><span class="ph-tweet-handle"> @armyarg_oficial</span></span><span class="ph-tweet-meta-r">21:03</span></p></div><div class="ph-tweet-text">
+
+<p>THEY'RE HERE. THE ESTADIO UNICO IS SHAKING. THE CROWD IS INSANE. #BTSArgentina</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 98K</span><span class="ph-tweet-stat">↻ 67K</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">lu</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">lu⁷</span><span class="ph-tweet-handle"> @lusuga_</span></span><span class="ph-tweet-meta-r">21:17</span></p></div><div class="ph-tweet-text">
+
+<p>yoongi just RAN across the stage. is running. with six months of pregnancy. RUNNING. ARGENTINA WHAT DID YOU DO TO HIM</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 212K</span><span class="ph-tweet-stat">↻ 134K</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">so</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">softminimalist</span><span class="ph-tweet-handle"> @softminimalist_</span></span><span class="ph-tweet-meta-r">21:44</span></p></div><div class="ph-tweet-text">
+
+<p>jungkook has not left yoongi's side for the entire show. every single song. he's always within arm's reach. namjoon has been watching from the other side. they're surrounding him.</p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 441K</span><span class="ph-tweet-stat">↻ 280K</span></p></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle"> </span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name"></span><span class="ph-tweet-handle"> </span></span><span class="ph-tweet-meta-r"></span></p></div><div class="ph-tweet-text">
+
+<p>Louder Than Bombs.</p></div><div class="ph-tweet-stats"></div></div><div class="ph-tweet">
+
+<p><span class="ph-tweet-av"><span class="ph-tweet-av-circle">pa</span></span><br />
+<span class="ph-tweet-body"></span></p><div class="ph-tweet-meta">
+
+<p><span class="ph-tweet-meta-l"><span class="ph-tweet-name">pam 💜</span><span class="ph-tweet-handle"> @pamyoongi</span></span><span class="ph-tweet-meta-r">22:06</span></p></div><div class="ph-tweet-text">
+
+<p>I was there. I was in the stadium. When Louder Than Bombs started I didn't know why I was crying until I did. We all felt it. Something was different tonight. He was singing it for someone. <span class="x-post-tag">#BTSArgentina</span></p></div><div class="ph-tweet-stats">
+
+<p><span class="ph-tweet-stat">♡ 567K</span><span class="ph-tweet-stat">↻ 312K</span><span class="ph-tweet-stat">💬 28K</span></p></div></div></div></div></div></div></div>
+
+<p>Yoongi felt as though his chest was about to burst; the lyrics took on a new meaning now that his body was literally carrying forward the future of his pack. He sang with a strength he didn't know he possessed and ignored Namjoon's warning glances. He ended the day with a sore back, but with a euphoria that made it impossible for him to forget that first day.</p>
+
+<p>On the 23rd of October, he was hit with some harsh facts. Yoongi woke up feeling as though his legs weren't his own; they were swollen and he felt constant pelvic pressure. "It's the climate up here, I swear the air is just weird, you know," he kept saying as the crew applied cold compresses around his ankles. The band members were reluctant to challenge him; they simply let him be and helped him rest. The show was a constant battle to overcome exhaustion. He moved as little as possible, relying heavily on the pack members who formed a protective shield around him during every move. The spark of the first day had turned into sheer willpower to keep from running out of breath mid-verse.</p>
+
+<p>But for the final show, Yoongi finally listened to his body. His belly felt too heavy, and he felt stabbing pains every time he tried to walk fast. With little preamble, he agreed that he would perform most of the setlist sitting on a chair. Jungkook stayed by his side for almost the entire concert, handing him water and making sure he didn't try to push himself too hard. It was a far more emotional finale; without the dancing, Yoongi focused on connecting with the sea of lights from their ARMY as he sang with one hand protectively resting on his belly. He bid farewell to Argentina with teary eyes, grateful that the audience had accepted him just as he was. He knew he had given his all on that stage and that now only Brazil and five more venues in Asia remained before he could, at last, settle back home.</p><div class="ws-timestamp">
+
+<p>———————————————————————————</p></div>
+
+<p><strong>Part 5: The final part of the journey</strong></p>
+
+<p>When they arrived in Kaohsiung in mid-November, the exhaustion from months of touring began to take its toll on the group. Behind the scenes, air conditioning wasn't doing the trick anymore; he needed someone to massage his swollen feet during costume changes. The pack members were ever-vigilant and rarely let him be alone. Yoongi silently appreciated it, though, especially when Jin would bring him Korean food or when Namjoon helped him settle into his seat on the plane so he could get a few hours' sleep. In Bangkok and Kuala Lumpur during the first half of December, the humid climate proved to be Yoongi's harshest foe. He felt the air thick and dense, and found it progressively harder to catch his breath after each verse. It was no longer about putting on a flawless performance, but about showing that the group stood in unity. Jungkook became particularly protective during this period and made sure that no one from the crew approached Yoongi uninvited. During their time in Malaysia, Yoongi spent much of his free time trying to find the best position to sleep in, saving his energy for the performances. By the time they landed in Singapore on the 17th of December, Yoongi was seven months pregnant and the baby was very active. During the four shows at the National Stadium, he would gaze at his belly with an absent-minded smile as he felt his baby's regular kicks, which he thought seemed to follow the beat of the music. When he wasn't looking, everyone else would take the chance to come over and place a hand on his bump, all in awe of the baby's strong kicks. Backstage, it no longer felt like a high-pressure world tour, but more like a family gathering where the only topic of conversation that mattered was Yoongi's wellbeing.</p>
+
+<p>They spent Christmas in Indonesia prior to their final shows. The night of the 24th, in their hotel suite in Jakarta, the seven of them gathered in front of the TV and surrounded themselves with Korean food that the staff had managed to find. Taehyung was leaning against Yoongi's shoulder, whilst Jimin was trying to come up with ideas for the baby's name. Jin joked, saying, "It's going to be the new leader of the pack. Namjoon won't be able to give a single order anymore." Looking fondly at Yoongi, who was dozing off whilst Jungkook gently stroked his round belly. Namjoon softly replied, "I just want the baby to be born safe and sound." Their future was likely to be a messy one with diapers all over the studio, but he wouldn't change it for anything else. Yoongi half-opened his eyes and murmured that, as long as the seven of them were together, the baby would have everything it needed.</p>
+
+<p>Finally, on the 26th and 27th of December, the Arirang tour reached its final stop of the year in Jakarta. Yoongi was at breaking point; his stomach felt too heavy, making it a daily struggle to find a comfortable way to sleep. The last concert of 2026 was a mixture of relief and sheer sentimentality. When the final song ended, Yoongi stood for a few extra seconds and looked at the crowd whilst trying to control his ragged breathing. He knew that a historic chapter was coming to an end. As he stepped off the stage for the last time, he collapsed into the arms of the team, letting out tears of both joy and contentment. He realised that he had succeeded: the tour was over and his baby was still safe with him.</p><div class="ws-timestamp">
+
+<p>———————————————————————————</p></div>
+
+<p><strong>Part 6: The end of the journey and the beginning of life</strong></p>
+
+<p>When the contractions started coming fast and steady during that early February morning, Yoongi forgot all the bravery he had built up during the tour. The pain wasn't something he could control with breathing exercises; it was a raw and relentless sensation that threatened to snap his spine down the middle. As he lay on the hospital bed, the dim light only served to highlight his paleness and the cold sweat soaking the back of his neck. He was afraid. It was a paralyzing fear that made his throat tighten at the thought that something might go wrong after he'd protected it across so many countries and stages. Every time a wave of pain shook him, Yoongi desperately sought contact with his packmates, digging his knuckles into the sheets until they turned white, and feeling like his body no longer belonged to him.</p>
+
+<p>Namjoon wouldn't let go of his hand and exuded a sort of calmness that Yoongi could tell was just an act, whereas the rest of them moved around the room without making a sound. They were all overwhelmed by their omega's sheer exposure. Yoongi closed his eyes and could only hear the baby's heartbeat on the monitor; it was a reassuring sound that kept him from losing touch with his surroundings as the pain turned into a blinding haze. He felt small, drained before the final push had even begun, and the thought of not being strong enough to bring the baby into the world made him shiver. It wasn't the physical pain that was breaking him, but the overwhelming responsibility that he felt weighing on his shoulders with every contraction.</p>
+
+<p>Finally, the time to push one last time came and Yoongi was out of breath. His lungs were burning and the pain clouded over his vision, but the voices whispering to him (or Taehyung's deep voice urging him to hold on and Jungkook's firm grip) gave him the last bit of energy he needed. It was a slowly and painfully drawn-out process, during which Yoongi felt as though his soul was being torn from his body. But when the first cry broke through the hospital room's heavy atmosphere, the pain vanished as if it had never been there. The feeling of emptiness in his belly was replaced by an immense warmth as they placed the little one on his chest. Yoongi sobbed, not from pain, but out of utter joy, and let his head fall back as the whole pack gathered around him in a warm crowd hug. They were all crying together at the wonder that had just been born.</p>
+
+<p>The private room was filled with liveliness just a few moments later. The members' parents arrived carrying flowers and gifts to create a lasting memento that Yoongi would cherish forever. His own mother wept silently at the sight of her granddaughter, whilst Namjoon's father shook his son's hand with a pride that said it all. Jin's mother, faithful to her style, was already giving them advice on healthy meals for Yoongi's recovery, whilst Taehyung's father held the baby with such naturalness, ensuring that she had the same curious look as his son had when he was young. This was the encounter of two worlds: the family of blood and the family that fate and music had brought them together.</p>
+
+<p>Amidst the visits, the discussion about similarities in appearance resurfaced. Taehyung was convinced that the shape of her lips was Yoongi's, whilst Jimin insisted that the little girl had his same sweet 'aura'. Jin, arms crossed and with a self-satisfied smile, looked at everyone and blurted out: "Look at her jawline, it's clearly the Kim family's good looks. You can tell she's going to be the prettiest in the whole kindergarten." Hoseok took pictures of every feature of the baby as he grinned, whilst Jungkook stood next to the crib, gazing at the baby with almost religious devotion.</p>
+
+<p>Meanwhile, Namjoon was staring at the baby in the arms of one of the adults, absentmindedly stroking his chin. "I don't want to say this, but… take a closer look at her face, will you?" Then he added, "…and the shape of her nose… It's an exact replica of Jungkook's."</p>
+
+<p>Jungkook blushed right away and scratched the back of his neck, but Taehyung stood up from his chair and crossed his arms with an overdramatic look of indignation.</p>
+
+<p>"Don't you dare say that!" Taehyung complained. "That's the last thing we need. If ARMY ends up hearing this, the idea that Yoongi and Jungkook look alike is going to start to be seen as the official truth. What's more, the baby's a newborn! We can't be sure about that, it's just too much! Namjoon, take it back!"</p>
+
+<p>Jin burst out laughing, enjoying Taehyung's melodramatic reaction, whilst Hoseok tried to play peacemaker by saying that the baby took after all of them in some way.</p>
+
+<p>Yoongi, sitting on the bed, was exhausted but seemed to be at a peaceful level of calm. Watching his loved ones bicker over the baby's resemblance, his families gathered in that room, and Jungkook gazing at the baby with almost devotional adoration, gave him a sense of security that success had never been able to offer. His family was fully reunited at last, surrounding the little bundle of joy who had made it through a world tour. He felt like the luckiest omega on the planet.</p>
+
+<p>Outside that room, ARMY were using the hashtag #WelcomeLittleArirang, which went viral worldwide in a matter of minutes. The fandom, which had gone from the jokiness of memes to the shock of the announcement, and then into absolute protection of Yoongi throughout the last few months of the tour, now was celebrating with a series of charity projects in the newborn's name. The respect Yoongi had asked for was honored; fans sent messages of love and hope, understanding that this little one was not just BTS's, but also a representation of an era in which family and love had prevailed over public scrutiny.</p>
+
+<p>That night, when quietness finally fell upon the room and only the seven members remained, Yoongi sat on the bed, leaning against Jin's shoulders. He felt at peace for the first time in many years. The adrenaline of the stage was incredibly powerful, but the weight of that tiny life sleeping in his arms gave him an unparalleled sense of security. And Yoongi felt invincible. He looked at his bandmates, close friends and lifelong partners, and felt certain that this was not the end of their journey, but the start of another new chapter.</p>
+
+<p>At last, Yoongi picked up his phone.</p><div class="yk-wrap"><div class="yk-shell">
+
+<p><span class="yk-notch"></span></p><details class="yk-screen"><summary>
+    <div class="yk-off">
+     <span class="yk-off-bar"></span>
+     <span class="yk-off-hint">· · · tap to wake · · ·</span>
+    </div>
+   </summary><details class="yk-screen"><summary>
+     <div class="yk-lock">
+      <div class="yk-lock-bg"><img src="https://nicolaisromanovz-maker.github.io/arirang-images-ao3-fanfic/Fondo%20lockscreen.jpeg" alt=""></div>
+      <div class="yk-lock-overlay"></div>
+      <div class="yk-lock-ui">
+       <div class="yk-clock">
+        <span class="yk-hm">2:47</span>
+        <span class="yk-dt">Monday, February 14</span>
+       </div>
+       <div class="yk-nfs">
+        <div class="yk-nf"><span class="yk-nf-ic">📷</span><span class="yk-nf-b"><span class="yk-nf-r"><span class="yk-nf-app">Instagram</span><span class="yk-nf-tm">3m</span></span><span class="yk-nf-title">agustd</span><span class="yk-nf-msg">2.4M comments in the last hour</span></span></div>
+        <div class="yk-nf"><span class="yk-nf-ic">W</span><span class="yk-nf-b"><span class="yk-nf-r"><span class="yk-nf-app">Weverse</span><span class="yk-nf-tm">1m</span></span><span class="yk-nf-title">BTS</span><span class="yk-nf-msg">847K new notifications</span></span></div>
+        <div class="yk-nf"><span class="yk-nf-ic">𝕏</span><span class="yk-nf-b"><span class="yk-nf-r"><span class="yk-nf-app">X</span><span class="yk-nf-tm">4m</span></span><span class="yk-nf-title">Twitter</span><span class="yk-nf-msg">#YOONGI trending · 2.4M posts</span></span></div>
+        <div class="yk-nf"><span class="yk-nf-ic">💬</span><span class="yk-nf-b"><span class="yk-nf-r"><span class="yk-nf-app">Messages</span><span class="yk-nf-tm">5m</span></span><span class="yk-nf-title">rkive</span><span class="yk-nf-msg">I'm finally a dadㅜㅜ</span></span></div>
+        <div class="yk-nf"><span class="yk-nf-ic">💬</span><span class="yk-nf-b"><span class="yk-nf-r"><span class="yk-nf-app">Messages</span><span class="yk-nf-tm">6m</span></span><span class="yk-nf-title">j.m</span><span class="yk-nf-msg">형, 정말 수고 많았어!!!</span></span></div>
+       </div>
+       <span class="yk-swipe">─── tap to unlock ───</span>
+      </div>
+     </div>
+    </summary><details class="yk-screen"><summary>
+      <div class="yk-home">
+       <div class="yk-home-bg"><img src="https://nicolaisromanovz-maker.github.io/arirang-images-ao3-fanfic/Fondo%20lockscreen.jpeg" alt=""><div class="yk-home-overlay"></div></div>
+       <div class="yk-home-ui">
+        <span class="yk-home-time">2:47</span>
+        <div class="yk-app-row">
+         <div class="yk-ac"><span class="yk-ai">🌐</span><span class="yk-al">Weverse</span></div>
+         <div class="yk-ac"><span class="yk-ai yk-app-naver">N</span><span class="yk-al">Naver</span></div>
+         <div class="yk-ac"><span class="yk-ai yk-app-yt">▶</span><span class="yk-al">YouTube</span></div>
+         <div class="yk-ac"><span class="yk-ai yk-app-ig">📷<span class="yk-badge">99+</span></span><span class="yk-al">Instagram</span></div>
+        </div>
+        <div class="yk-app-row">
+         <div class="yk-ac"><span class="yk-ai yk-app-mail">✉</span><span class="yk-al">Mail</span></div>
+         <div class="yk-ac"><span class="yk-ai yk-app-gallery">📷</span><span class="yk-al">Gallery</span></div>
+         <div class="yk-ac"></div>
+         <div class="yk-ac"></div>
+        </div>
+
+<p>tap Instagram to open</p></div>
+      </div>
+     </summary><details class="yk-screen"><summary>
+       <div class="yk-ig">
+        <div class="yk-bar">
+         <span>←</span>
+         <span class="yk-bar-m">agustd <span class="yk-chk">✓</span></span>
+         <span class="yk-bar-r">⋯</span>
+        </div>
+        <div class="yk-ig-prof">
+         <span class="yk-av-ring"><span class="yk-av-in"><img src="https://nicolaisromanovz-maker.github.io/arirang-images-ao3-fanfic/Avatar%20gato%20negro.jpeg" alt=""></span></span>
+         <span class="yk-ig-stats">
+          <span class="yk-ig-stat"><span class="yk-sn">57</span><span class="yk-sl">posts</span></span>
+          <span class="yk-ig-stat"><span class="yk-sn">53.7M</span><span class="yk-sl">followers</span></span>
+          <span class="yk-ig-stat"><span class="yk-sn">7</span><span class="yk-sl">following</span></span>
+         </span>
+        </div>
+        <div class="yk-ig-bio">
+         <span class="yk-bn">SUGA of BTS 민윤기</span>
+         <span class="yk-bs">valent8na__sami.nyu and 54 others follow</span>
+        </div>
+        <div class="yk-ig-btns">
+         <span class="yk-ib">Following ▼</span>
+         <span class="yk-ib"></span>
+         <span class="yk-ib">Message</span>
+         <span class="yk-ib"></span>
+         <span class="yk-ib">👤+</span>
+        </div>
+        <div class="yk-ig-hls">
+         <span class="yk-hl"><span class="yk-hl-r">🎸</span><span class="yk-hl-l">D-DAY</span></span>
+         <span class="yk-hl"><span class="yk-hl-r">🐕</span><span class="yk-hl-l">Holly</span></span>
+         <span class="yk-hl"><span class="yk-hl-r">🐱‍⬛</span><span class="yk-hl-l">Tang</span></span>
+         <span class="yk-hl"><span class="yk-hl-r">🎤</span><span class="yk-hl-l">ARIRANG</span></span>
+        </div>
+        <div class="yk-ig-tabs">
+         <span class="yk-it yk-it-on">⊞</span>
+         <span class="yk-it">▶</span>
+         <span class="yk-it">☺</span>
+        </div>
+        <div class="yk-ig-grid">
+         <span class="yk-th"><img src="https://nicolaisromanovz-maker.github.io/arirang-images-ao3-fanfic/Foto%20carrusel%201.png" alt=""><span class="yk-th-multi">❏</span></span>
+         <span class="yk-th"></span>
+         <span class="yk-th"></span>
+        </div>
+        <div class="yk-ig-grid">
+         <span class="yk-th"></span>
+         <span class="yk-th"></span>
+         <span class="yk-th"></span>
+        </div>
+        <div class="yk-ig-grid">
+         <span class="yk-th"></span>
+         <span class="yk-th"></span>
+         <span class="yk-th"></span>
+        </div>
+
+<p>tap the photo to open post</p></div>
+      </summary><div class="yk-post"><div class="yk-bar">
+
+<p><span>←</span><br />
+<span class="yk-bar-m">Post</span><br />
+<span class="yk-bar-r">⋯</span></p></div><div class="yk-post-hd">
+
+<p><span class="yk-sm-ring"><span class="yk-sm-in"><img src="https://nicolaisromanovz-maker.github.io/arirang-images-ao3-fanfic/Avatar%20gato%20negro.jpeg" alt=""></span></span><br />
+<span class="yk-post-ui"><span class="yk-bn">agustd <span class="yk-chk">✓</span></span><span class="yk-post-loc">Seoul, Korea</span></span><br />
+<span class="yk-post-more">⋯</span></p></div><details class="yk-slide"><summary><img src="https://nicolaisromanovz-maker.github.io/arirang-images-ao3-fanfic/Foto%20carrusel%201.png" class="yk-car-img" alt="1/3"><div class="yk-slide-hint">► 1 / 3 · tap for next</div></summary><details class="yk-slide"><summary><img src="https://nicolaisromanovz-maker.github.io/arirang-images-ao3-fanfic/Foto%20carrusel%202.png" class="yk-car-img" alt="2/3"><div class="yk-slide-hint">► 2 / 3 · tap for next</div></summary>
+
+<p><img src="https://nicolaisromanovz-maker.github.io/arirang-images-ao3-fanfic/Foto%20carrusel%203.jpeg" class="yk-car-img" alt="3/3"></p><div class="yk-slide-hint">
+
+<p>· · · 3 / 3</p></div></details></details><div class="yk-pa">
+
+<p>♡  💬  ⇗  <span>🔖</span></p></div><div class="yk-pl">
+
+<p>2,847,391 likes</p></div><div class="yk-pc">
+
+<p><span class="yk-pu">agustd</span> 엀난, 이 세상에 아주 특&amp;#ubcc4;한 작은 사람을 막이합니다. 기다뫐 주션서 감사합니다. 저희를 존중해 주시고, 우리 가족의 일원이 되어 주션서 감사합니다. 그끔가 성장하는 모습을 함께 지&amp;#ucf1c;&amp;#ubcf4;고 싶고, 우리가 함&amp;#uaebc;&amp;#ud560; 때 이 세상이 알마나 아름답즄지 잠가 만가 알게 되길 &amp;#bc14;랍니다. 저희의 새로운 맥내 몀버를 따뚈하게 맞지주세요: Minseo (민서). 👶</p></div><details class="yk-expand"><summary>See translation ►</summary><div class="yk-tr">
+
+<p>Today, I welcome a very special little person into this world. Thank you for being patient, for respecting us, and for becoming part of our family. I look forward to watching her grow and hope she comes to see just how beautiful the universe is when we are together. Please give a warm welcome to our newest band member: Minseo (민서). 👶</p></div></details><div class="yk-pt">
+
+<p>2 minutes ago · February 14, 2027</p></div><details class="yk-more"><summary>View all 847,293 comments ►</summary><div class="yk-cm">
+
+<p><span class="yk-cm-av">💜</span><span class="yk-cm-b"><span class="yk-cm-u">bts.bighitofficial <span class="yk-chk">✓</span></span> 💜💜💜<span class="yk-cm-m">2m</span></span></p></div><div class="yk-cm">
+
+<p><span class="yk-cm-av">🐶</span><span class="yk-cm-b"><span class="yk-cm-u">thv <span class="yk-chk">✓</span></span> 우리의 작은 별!!⭐<span class="yk-cm-m">1m</span></span></p></div><div class="yk-cm">
+
+<p><span class="yk-cm-av">🏍</span><span class="yk-cm-b"><span class="yk-cm-u">mnijungkook <span class="yk-chk">✓</span></span> my babies!~<span class="yk-cm-m">just now</span></span></p></div><div class="yk-cm">
+
+<p><span class="yk-cm-av">☀️</span><span class="yk-cm-b"><span class="yk-cm-u">uarmyhope <span class="yk-chk">✓</span></span> 🥰✨ 😍💖 🥰🫶<span class="yk-cm-m">just now</span></span></p></div><div class="yk-cm">
+
+<p><span class="yk-cm-av">🇦🇷</span><span class="yk-cm-b"><span class="yk-cm-u">hoolitang</span> Estaba preñado de verdad, las escritoras de fanfics una adelantadas.<span class="yk-cm-m">just now · 841K ♡</span></span></p></div><div class="yk-cm">
+
+<p><span class="yk-cm-av">⭐</span><span class="yk-cm-b"><span class="yk-cm-u">jimintopera</span> ojalá los bts supieran que hay alguien como ellos que también quiere preñar a yoongi so bad (yo)<span class="yk-cm-m">just now · 1.7M ♡</span></span></p></div></details></div></details></details></details></details></div></div>
+
+<p>Yoongi put his phone away and rested his head on Seokjin’s shoulder once again. For the first time in a long while, he slept soundly, knowing that his rightful home was exactly where his soul belonged.</p><div class="ws-silence">
+
+<p>오늘.<br />
+<span>today.</span></p></div>
+</div>
+</body>
+</html>

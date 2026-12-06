@@ -1,0 +1,4644 @@
+#workskin * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#workskin .ws-block {
+  margin-bottom: 3em;
+}
+
+#workskin .ws-divider {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  color: #555;
+  padding: 2em 0;
+  font-family: Arial, sans-serif;
+}
+
+#workskin .ws-silence {
+  text-align: center;
+  padding: 4em 0;
+  font-size: 12px;
+  color: #444;
+  font-style: italic;
+  font-family: Arial, sans-serif;
+  letter-spacing: 0.1em;
+}
+
+#workskin .phone {
+  width: 320px;
+  margin: 0 auto 3em auto;
+  background: #111;
+  border-radius: 40px;
+  border: 2px solid #2a2a2a;
+  padding: 14px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 20px 60px #00000088;
+}
+
+#workskin .phone-screen {
+  background: #000;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+#workskin .lockscreen {
+  background: #0a0a0a;
+  padding: 40px 24px 28px;
+  text-align: center;
+  border-radius: 28px;
+}
+
+#workskin .lock-time {
+  font-size: 52px;
+  font-weight: 100;
+  color: #fff;
+  letter-spacing: -1px;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+#workskin .lock-date {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 24px;
+  letter-spacing: 0.05em;
+}
+
+#workskin .lock-notif-group {
+  margin-bottom: 12px;
+}
+
+#workskin .lock-notif {
+  background: #1c1c1e;
+  border-radius: 14px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+#workskin .lock-notif-header {
+  display: table;
+  width: 100%;
+  margin-bottom: 3px;
+}
+
+#workskin .lock-notif-app {
+  display: table-cell;
+  font-size: 10px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  vertical-align: middle;
+}
+
+#workskin .lock-notif-time {
+  display: table-cell;
+  font-size: 10px;
+  color: #555;
+  text-align: right;
+  vertical-align: middle;
+}
+
+#workskin .lock-notif-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #ddd;
+  margin-bottom: 2px;
+}
+
+#workskin .lock-notif-body {
+  font-size: 11px;
+  color: #888;
+  line-height: 1.4;
+}
+
+#workskin .lock-notif.hybe {
+  border-left: 3px solid #c0a060;
+}
+
+#workskin .lock-notif.member {
+  border-left: 3px solid #7f77dd;
+}
+
+#workskin .lock-notif.weverse {
+  border-left: 3px solid #9ae86e;
+}
+
+#workskin .lock-notif.news {
+  border-left: 3px solid #e05050;
+}
+
+#workskin .lock-notif.instagram {
+  border-left: 3px solid #c13584;
+}
+
+#workskin .lock-unlock-hint {
+  font-size: 11px;
+  color: #444;
+  margin-top: 20px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+#workskin .homescreen {
+  background: #0a0a0a;
+  padding: 28px 16px 20px;
+  border-radius: 28px;
+}
+
+#workskin .home-time {
+  font-size: 32px;
+  font-weight: 200;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 24px;
+  letter-spacing: -0.5px;
+}
+
+#workskin .home-apps {
+  width: 100%;
+}
+
+#workskin .home-apps-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+#workskin .home-app-cell {
+  display: table-cell;
+  width: 25%;
+  text-align: center;
+  vertical-align: top;
+  padding: 4px;
+}
+
+#workskin .home-app-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  margin: 0 auto 4px auto;
+  display: block;
+  text-align: center;
+  line-height: 52px;
+  font-size: 22px;
+}
+
+#workskin .home-app-icon.weverse {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: #9ae86e;
+  font-weight: 900;
+  font-size: 18px;
+}
+
+#workskin .home-app-icon.instagram {
+  background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+  color: #fff;
+  font-size: 16px;
+}
+
+#workskin .home-app-icon.x-app {
+  background: #000;
+  border: 1px solid #333;
+  color: #fff;
+  font-weight: 900;
+  font-size: 15px;
+}
+
+#workskin .home-app-icon.messages {
+  background: #1c7a1c;
+  color: #fff;
+}
+
+#workskin .home-app-icon.camera {
+  background: #1a1a2e;
+  color: #aaa;
+}
+
+#workskin .home-app-icon.music {
+  background: #fc3c44;
+  color: #fff;
+}
+
+#workskin .home-app-icon.news {
+  background: #e0302a;
+  color: #fff;
+  font-size: 14px;
+}
+
+#workskin .home-app-icon.phone-app {
+  background: #28a745;
+  color: #fff;
+}
+
+#workskin .home-app-badge {
+  display: inline-block;
+  background: #e0302a;
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  border-radius: 99px;
+  padding: 1px 5px;
+  margin-bottom: 2px;
+  min-width: 16px;
+  text-align: center;
+}
+
+#workskin .home-app-label {
+  font-size: 9px;
+  color: #888;
+  display: block;
+}
+
+#workskin .wv-app {
+  background: #000;
+  border-radius: 0;
+  font-family: Arial, sans-serif;
+}
+
+#workskin .wv-app-header {
+  background: #000;
+  border-bottom: 1px solid #1a1a1a;
+  padding: 12px 14px 8px;
+  display: table;
+  width: 100%;
+}
+
+#workskin .wv-app-header-left {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .wv-app-logo {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  background: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 22px;
+  font-size: 11px;
+  font-weight: 900;
+  color: #000;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+#workskin .wv-app-brand {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  vertical-align: middle;
+}
+
+#workskin .wv-app-tabs {
+  display: table;
+  width: 100%;
+  background: #000;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .wv-app-tab {
+  display: table-cell;
+  font-size: 10px;
+  color: #555;
+  padding: 8px 4px;
+  text-align: center;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+
+#workskin .wv-app-tab.active {
+  color: #fff;
+  border-bottom: 2px solid #fff;
+  font-weight: 700;
+}
+
+#workskin .wv-notice-list {
+  padding: 12px 14px;
+}
+
+#workskin .wv-notice-row {
+  padding: 10px 0;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .wv-notice-row:last-child {
+  border-bottom: none;
+}
+
+#workskin .wv-notice-row-title {
+  font-size: 12px;
+  color: #ccc;
+  line-height: 1.5;
+  margin-bottom: 3px;
+}
+
+#workskin .wv-notice-row-title.main {
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+#workskin .wv-notice-row-date {
+  font-size: 10px;
+  color: #444;
+}
+
+#workskin .wv-detail {
+  padding: 16px 14px;
+  background: #000;
+}
+
+#workskin .wv-detail-back {
+  font-size: 11px;
+  color: #555;
+  margin-bottom: 12px;
+  letter-spacing: 0.05em;
+}
+
+#workskin .wv-detail-tag {
+  font-size: 9px;
+  color: #666;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+#workskin .wv-detail-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.5;
+  margin-bottom: 4px;
+}
+
+#workskin .wv-detail-date {
+  font-size: 11px;
+  color: #444;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .wv-detail-body {
+  font-size: 12px;
+  color: #aaa;
+  line-height: 1.9;
+}
+
+#workskin .wv-detail-body p {
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+#workskin .wv-detail-section {
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+#workskin .wv-detail-bullet {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 4px;
+  padding-left: 4px;
+}
+
+#workskin .wv-detail-arr {
+  color: #fff;
+  margin-right: 6px;
+}
+
+#workskin .wv-detail-note {
+  font-size: 11px;
+  color: #444;
+  margin-top: 14px;
+  line-height: 1.8;
+  border-top: 1px solid #1a1a1a;
+  padding-top: 10px;
+}
+
+#workskin .wv-detail-note-sym {
+  color: #555;
+}
+
+#workskin .wv-detail-thanks {
+  font-size: 12px;
+  color: #666;
+  margin-top: 14px;
+}
+
+#workskin .x-app {
+  background: #000;
+  font-family: Arial, sans-serif;
+}
+
+#workskin .x-app-header {
+  background: #000;
+  border-bottom: 1px solid #1a1a1a;
+  padding: 12px 14px;
+  display: table;
+  width: 100%;
+}
+
+#workskin .x-app-header-left {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .x-app-header-right {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 10px;
+  color: #555;
+}
+
+#workskin .x-app-logo {
+  display: inline-block;
+  vertical-align: middle;
+  width: 16px;
+  height: 16px;
+  margin-right: 6px;
+}
+
+#workskin .x-app-title {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .x-pills {
+  padding: 8px 12px;
+  border-bottom: 1px solid #1a1a1a;
+  background: #050505;
+}
+
+#workskin .x-pills-label {
+  font-size: 10px;
+  color: #555;
+  margin-right: 4px;
+}
+
+#workskin .x-pill-sm {
+  display: inline-block;
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  border: 1px solid #222;
+  color: #666;
+  background: #0a0a0a;
+  margin-right: 4px;
+  margin-bottom: 2px;
+}
+
+#workskin .x-pill-sm.hot {
+  color: #e05050;
+  border-color: #5a1a1a;
+  background: #1a0505;
+}
+
+#workskin .x-post {
+  display: table;
+  width: 100%;
+  border-bottom: 1px solid #1a1a1a;
+  padding: 10px 12px;
+}
+
+#workskin .x-post:last-child {
+  border-bottom: none;
+}
+
+#workskin .x-post-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 38px;
+}
+
+#workskin .x-post-av-circle {
+  display: block;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .x-post-body {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 4px;
+}
+
+#workskin .x-post-meta {
+  display: table;
+  width: 100%;
+  margin-bottom: 3px;
+}
+
+#workskin .x-post-meta-left {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .x-post-meta-right {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 10px;
+  color: #444;
+  white-space: nowrap;
+}
+
+#workskin .x-post-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #e8e8e8;
+  margin-right: 3px;
+}
+
+#workskin .x-post-handle {
+  font-size: 10px;
+  color: #555;
+}
+
+#workskin .x-post-text {
+  font-size: 12px;
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+#workskin .x-post-tag {
+  color: #1d9bf0;
+}
+
+#workskin .x-post-stats {
+  font-size: 10px;
+  color: #444;
+}
+
+#workskin .x-post-stat {
+  margin-right: 12px;
+}
+
+#workskin .x-post-deleted {
+  padding: 10px 12px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .x-post-deleted-inner {
+  background: #0d0d0d;
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 11px;
+  color: #333;
+  font-style: italic;
+  text-align: center;
+}
+
+#workskin .x-quote {
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-top: 6px;
+  background: #050505;
+}
+
+#workskin .x-quote-name {
+  font-size: 10px;
+  font-weight: 700;
+  color: #888;
+  margin-bottom: 2px;
+}
+
+#workskin .x-quote-text {
+  font-size: 11px;
+  color: #666;
+  line-height: 1.5;
+}
+
+#workskin .x-section-header {
+  padding: 8px 12px;
+  background: #050505;
+  border-bottom: 1px solid #1a1a1a;
+  font-size: 10px;
+  color: #444;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+#workskin .ig-app {
+  background: #000;
+  font-family: Arial, sans-serif;
+}
+
+#workskin .ig-app-header {
+  display: table;
+  width: 100%;
+  border-bottom: 1px solid #1a1a1a;
+  padding: 12px 14px;
+  background: #000;
+}
+
+#workskin .ig-app-header-left {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .ig-app-header-right {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 18px;
+  color: #fff;
+}
+
+#workskin .ig-username {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-verified {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 14px;
+  font-size: 9px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 3px;
+}
+
+#workskin .ig-profile {
+  padding: 14px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .ig-profile-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+#workskin .ig-avatar-cell {
+  display: table-cell;
+  vertical-align: middle;
+  width: 70px;
+}
+
+#workskin .ig-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #333;
+  display: block;
+  text-align: center;
+  line-height: 56px;
+  font-size: 20px;
+  color: #555;
+}
+
+#workskin .ig-stats-cell {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .ig-stats-row {
+  display: table;
+  width: 100%;
+}
+
+#workskin .ig-stat-cell {
+  display: table-cell;
+  text-align: center;
+  vertical-align: top;
+}
+
+#workskin .ig-stat-num {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-stat-label {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .ig-bio-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+#workskin .ig-bio-text {
+  font-size: 11px;
+  color: #aaa;
+  line-height: 1.5;
+}
+
+#workskin .ig-grid-row {
+  display: table;
+  width: 100%;
+}
+
+#workskin .ig-grid-cell {
+  display: table-cell;
+  width: 33.33%;
+  padding: 1px;
+  vertical-align: top;
+}
+
+#workskin .ig-grid-placeholder {
+  display: block;
+  width: 100%;
+  height: 80px;
+  background: #111;
+  border: 1px solid #1a1a1a;
+}
+
+#workskin .ig-grid-placeholder.darker {
+  background: #080808;
+}
+
+#workskin .ig-grid-placeholder.medium {
+  background: #141414;
+}
+
+#workskin .ig-post-detail {
+  border-top: 1px solid #1a1a1a;
+}
+
+#workskin .ig-post-header {
+  display: table;
+  width: 100%;
+  padding: 10px 14px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+#workskin .ig-post-header-av {
+  display: table-cell;
+  vertical-align: middle;
+  width: 36px;
+}
+
+#workskin .ig-post-header-av-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #222;
+  border: 1px solid #333;
+  display: block;
+}
+
+#workskin .ig-post-header-info {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .ig-post-header-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-post-header-location {
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .ig-carousel {
+  background: #000;
+}
+
+#workskin .ig-carousel-slide {
+  background: #080808;
+  border-bottom: 1px solid #111;
+}
+
+#workskin .ig-carousel-img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  background: #0a0a0a;
+  border: none;
+  text-align: center;
+  line-height: 240px;
+  font-size: 40px;
+  color: #1a1a1a;
+}
+
+#workskin .ig-carousel-img.dark1 {
+  background: #050505;
+}
+
+#workskin .ig-carousel-img.dark2 {
+  background: #0c0c0c;
+}
+
+#workskin .ig-carousel-img.dark3 {
+  background: #080808;
+}
+
+#workskin .ig-carousel-img.dark4 {
+  background: #111;
+}
+
+#workskin .ig-carousel-img img {
+  width: 100%;
+  height: 240px;
+  display: block;
+}
+
+#workskin .ig-carousel-dots {
+  text-align: center;
+  padding: 6px 0;
+  background: #000;
+}
+
+#workskin .ig-carousel-dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #333;
+  margin-right: 4px;
+}
+
+#workskin .ig-carousel-dot.active {
+  background: #3897f0;
+}
+
+#workskin .ig-post-actions {
+  padding: 10px 14px 6px;
+  background: #000;
+}
+
+#workskin .ig-post-actions-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+#workskin .ig-actions-left {
+  display: table-cell;
+  vertical-align: middle;
+  font-size: 18px;
+  color: #fff;
+}
+
+#workskin .ig-actions-right {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 18px;
+  color: #fff;
+}
+
+#workskin .ig-action-icon {
+  margin-right: 12px;
+}
+
+#workskin .ig-likes {
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+#workskin .ig-caption {
+  font-size: 12px;
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+#workskin .ig-caption-user {
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-translate-wrap {
+  margin-bottom: 6px;
+}
+
+#workskin .ig-translate-btn {
+  font-size: 11px;
+  color: #888;
+  border: 1px solid #222;
+  border-radius: 4px;
+  padding: 2px 8px;
+  background: #0a0a0a;
+  cursor: pointer;
+  display: inline-block;
+}
+
+#workskin .ig-translated {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid #1a1a1a;
+  line-height: 1.6;
+  display: none;
+}
+
+#workskin .ig-translate-details summary {
+  font-size: 11px;
+  color: #888;
+  border: 1px solid #222;
+  border-radius: 4px;
+  padding: 2px 8px;
+  background: #0a0a0a;
+  cursor: pointer;
+  display: inline-block;
+  margin-bottom: 4px;
+  list-style: none;
+}
+
+#workskin .ig-translate-details summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ig-translate-content {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 4px;
+  padding: 8px 10px;
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  background: #080808;
+  line-height: 1.7;
+}
+
+#workskin .ig-comments-toggle summary {
+  font-size: 11px;
+  color: #555;
+  cursor: pointer;
+  padding: 4px 14px;
+  list-style: none;
+  display: block;
+}
+
+#workskin .ig-comments-toggle summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ig-comment {
+  display: table;
+  width: 100%;
+  padding: 6px 14px;
+  border-top: 1px solid #0d0d0d;
+}
+
+#workskin .ig-comment-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 28px;
+}
+
+#workskin .ig-comment-av-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #1a1a1a;
+  border: 1px solid #222;
+  display: block;
+}
+
+#workskin .ig-comment-body {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 6px;
+}
+
+#workskin .ig-comment-user {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  margin-right: 4px;
+}
+
+#workskin .ig-comment-text {
+  font-size: 11px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+#workskin .ig-comment-time {
+  font-size: 10px;
+  color: #444;
+  margin-top: 2px;
+}
+
+#workskin .ig-comment-verified {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 11px;
+  font-size: 7px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+#workskin details.ws-toggle {
+  margin-bottom: 1em;
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #050505;
+}
+
+#workskin details.ws-toggle summary {
+  padding: 10px 14px;
+  font-size: 12px;
+  color: #555;
+  cursor: pointer;
+  list-style: none;
+  display: block;
+  border-bottom: 1px solid transparent;
+}
+
+#workskin details.ws-toggle[open] summary {
+  border-bottom: 1px solid #1a1a1a;
+  color: #888;
+}
+
+#workskin details.ws-toggle summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.ws-toggle .ws-toggle-content {
+  padding: 10px 14px;
+}
+
+#workskin .phone-nav {
+  display: table;
+  width: 100%;
+  background: #0a0a0a;
+  border-top: 1px solid #1a1a1a;
+  padding: 8px 0 4px;
+}
+
+#workskin .phone-nav-btn {
+  display: table-cell;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 9px;
+  color: #555;
+  padding: 4px;
+}
+
+#workskin .phone-nav-btn.active {
+  color: #fff;
+}
+
+#workskin .ws-timestamp {
+  text-align: center;
+  font-size: 10px;
+  color: #333;
+  letter-spacing: 0.2em;
+  padding: 1.5em 0;
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+}
+
+#workskin .ws-thread-line {
+  border-left: 2px solid #1a1a1a;
+  margin-left: 20px;
+  padding-left: 12px;
+  margin-bottom: 1em;
+}
+
+#workskin .ws-thread-line.hot {
+  border-left-color: #3a1a1a;
+}
+
+#workskin details.ph summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+#workskin details.ph summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-wrap {
+  display: block;
+  width: 280px;
+  margin: 3em auto;
+  font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif;
+}
+
+#workskin .ph-shell {
+  display: block;
+  background: #0d0d0d;
+  border: 2px solid #2a2a2a;
+  border-radius: 42px;
+  padding: 10px;
+  box-shadow: 0 0 0 1px #333,
+    0 0 60px rgba(0,0,0,0.8),
+    inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+#workskin .ph-notch {
+  display: block;
+  width: 90px;
+  height: 22px;
+  background: #000;
+  border-radius: 0 0 14px 14px;
+  margin: 0 auto;
+}
+
+#workskin .ph-screen {
+  display: block;
+  background: #000;
+  border-radius: 32px;
+  overflow: hidden;
+  height: 560px;
+}
+
+#workskin .ph-status {
+  display: table;
+  width: 100%;
+  height: 28px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  background: #000;
+}
+
+#workskin .ph-status-l {
+  display: table-cell;
+  vertical-align: middle;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .ph-status-r {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 10px;
+  color: #fff;
+}
+
+#workskin .ph-view {
+  display: block;
+  height: 532px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #000;
+}
+
+#workskin .ph-view::-webkit-scrollbar {
+  width: 3px;
+}
+
+#workskin .ph-view::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#workskin .ph-view::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 3px;
+}
+
+#workskin .ph-lock {
+  display: block;
+  background: #000;
+  min-height: 532px;
+}
+
+#workskin .ph-lock-img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  background: #111;
+}
+
+#workskin .ph-lock-img img {
+  width: 100%;
+  display: block;
+  margin-top: -20px;
+}
+
+#workskin .ph-lock-time {
+  display: block;
+  text-align: center;
+  padding: 10px 0 4px;
+}
+
+#workskin .ph-lock-hm {
+  display: block;
+  font-size: 54px;
+  font-weight: 100;
+  color: #fff;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+#workskin .ph-lock-date {
+  display: block;
+  font-size: 11px;
+  color: #999;
+  margin-top: 2px;
+  letter-spacing: 0.02em;
+}
+
+#workskin .ph-notifs {
+  display: block;
+  padding: 8px 10px 0;
+}
+
+#workskin .ph-notif {
+  display: table;
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(30,30,32,0.92);
+  border-radius: 12px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+
+#workskin .ph-notif-ic {
+  display: table-cell;
+  vertical-align: middle;
+  width: 26px;
+}
+
+#workskin .ph-notif-ic-inner {
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  text-align: center;
+  line-height: 22px;
+  font-size: 11px;
+}
+
+#workskin .ph-notif-body {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .ph-notif-app {
+  display: block;
+  font-size: 9px;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 1px;
+}
+
+#workskin .ph-notif-text {
+  display: block;
+  font-size: 11px;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+#workskin .ph-notif-t {
+  display: table-cell;
+  vertical-align: top;
+  font-size: 9px;
+  color: #444;
+  white-space: nowrap;
+  padding-left: 4px;
+}
+
+#workskin details.ph-lock-wrap > summary {
+  display: block;
+  text-align: center;
+  padding: 14px 0 12px;
+  list-style: none;
+  cursor: pointer;
+}
+
+#workskin details.ph-lock-wrap > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-unlock-btn {
+  display: inline-block;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 16px;
+  padding: 7px 22px;
+  font-size: 11px;
+  color: #bbb;
+  letter-spacing: 0.08em;
+  background: rgba(255,255,255,0.06);
+}
+
+#workskin .ph-unlock-hint {
+  display: block;
+  font-size: 9px;
+  color: #2a2a2a;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-top: 5px;
+}
+
+#workskin details.ph-lock-wrap[open] > summary {
+  display: none;
+}
+
+#workskin .ph-home {
+  display: block;
+  padding: 12px 8px;
+  background: #000;
+  min-height: 532px;
+}
+
+#workskin .ph-home-label {
+  display: block;
+  text-align: center;
+  font-size: 9px;
+  color: #222;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  padding-bottom: 14px;
+}
+
+#workskin .ph-app-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+#workskin .ph-app-cell {
+  display: table-cell;
+  width: 25%;
+  text-align: center;
+  vertical-align: top;
+  padding: 2px;
+}
+
+#workskin details.ph-app > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+#workskin details.ph-app > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-icon {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  margin: 0 auto 4px;
+  text-align: center;
+  line-height: 52px;
+  font-size: 24px;
+}
+
+#workskin .ph-icon-lbl {
+  display: block;
+  font-size: 9px;
+  color: #ccc;
+}
+
+#workskin .ic-weverse {
+  background: #000;
+  border: 1px solid #2a2a2a;
+}
+
+#workskin .ic-naver {
+  background: #03c75a;
+}
+
+#workskin .ic-youtube {
+  background: #ff0000;
+}
+
+#workskin .ic-tiktok {
+  background: #010101;
+  border: 1px solid #2a2a2a;
+}
+
+#workskin .ic-google {
+  background: #fff;
+}
+
+#workskin .ic-messages {
+  background: #34c759;
+}
+
+#workskin .ic-instagram {
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+}
+
+#workskin details.ph-app[open] > summary {
+  display: none;
+}
+
+#workskin .ph-app-screen {
+  display: block;
+  min-height: 500px;
+  background: #000;
+}
+
+#workskin .ph-app-bar {
+  display: table;
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #111;
+  background: #000;
+}
+
+#workskin .ph-app-bar-l {
+  display: table-cell;
+  vertical-align: middle;
+  width: 36px;
+}
+
+#workskin .ph-app-bar-c {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .ph-app-bar-r {
+  display: table-cell;
+  vertical-align: middle;
+  width: 36px;
+  text-align: right;
+  font-size: 13px;
+  color: #fff;
+}
+
+#workskin details.ph-back > summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: #fff;
+  line-height: 1;
+  padding: 0;
+}
+
+#workskin details.ph-back > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.ph-back[open] ~ .ph-app-screen {
+  display: none;
+}
+
+#workskin details.ph-back[open] .ph-home {
+  display: block;
+}
+
+#workskin .ph-app-body {
+  display: block;
+  max-height: 488px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #000;
+}
+
+#workskin .ph-app-body::-webkit-scrollbar {
+  width: 2px;
+}
+
+#workskin .ph-app-body::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+}
+
+#workskin .ph-placeholder {
+  display: block;
+  text-align: center;
+  padding: 60px 20px;
+  color: #2a2a2a;
+  font-size: 11px;
+}
+
+#workskin .ph-placeholder-ic {
+  display: block;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+#workskin .ph-x-header {
+  display: table;
+  width: 100%;
+  padding: 8px 12px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #111;
+  background: #000;
+}
+
+#workskin .ph-x-header-l {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .ph-x-header-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #e8e8e8;
+}
+
+#workskin .ph-x-header-r {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 10px;
+  color: #444;
+  white-space: nowrap;
+}
+
+#workskin .ph-x-live {
+  color: #e05050;
+  font-size: 10px;
+}
+
+#workskin .ph-x-pills {
+  display: block;
+  padding: 6px 10px;
+  border-bottom: 1px solid #0f0f0f;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+#workskin .ph-x-pill {
+  display: inline-block;
+  background: #1a1a1a;
+  border: 1px solid #222;
+  border-radius: 12px;
+  padding: 3px 10px;
+  font-size: 10px;
+  color: #888;
+  margin-right: 6px;
+  white-space: nowrap;
+}
+
+#workskin .ph-x-pill.hot {
+  background: #1a1209;
+  border-color: #3a2a12;
+  color: #d4a843;
+}
+
+#workskin .ph-tweet {
+  display: table;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border-bottom: 1px solid #0f0f0f;
+}
+
+#workskin .ph-tweet-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 34px;
+}
+
+#workskin .ph-tweet-av-circle {
+  display: block;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 28px;
+  font-size: 9px;
+  font-weight: 700;
+  color: #fff;
+  background: #333;
+}
+
+#workskin .ph-tweet-body {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 4px;
+}
+
+#workskin .ph-tweet-meta {
+  display: table;
+  width: 100%;
+  margin-bottom: 3px;
+}
+
+#workskin .ph-tweet-meta-l {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .ph-tweet-meta-r {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  font-size: 9px;
+  color: #444;
+  white-space: nowrap;
+}
+
+#workskin .ph-tweet-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #e8e8e8;
+  margin-right: 3px;
+}
+
+#workskin .ph-tweet-handle {
+  font-size: 10px;
+  color: #555;
+}
+
+#workskin .ph-tweet-text {
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.55;
+  margin-bottom: 5px;
+}
+
+#workskin .ph-tweet-tag {
+  color: #1d9bf0;
+}
+
+#workskin .ph-tweet-stats {
+  font-size: 10px;
+  color: #444;
+}
+
+#workskin .ph-tweet-stat {
+  margin-right: 10px;
+}
+
+#workskin .ph-tweet-quote {
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  padding: 7px 9px;
+  margin-top: 5px;
+  background: #050505;
+}
+
+#workskin .ph-tweet-quote-name {
+  font-size: 10px;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 2px;
+}
+
+#workskin .ph-tweet-quote-text {
+  font-size: 10px;
+  color: #555;
+  line-height: 1.4;
+}
+
+#workskin .ph-x-divider {
+  display: block;
+  padding: 6px 12px;
+  background: #050505;
+  border-bottom: 1px solid #111;
+  font-size: 9px;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+#workskin .ph-tweet-deleted {
+  display: block;
+  margin: 4px 12px;
+  padding: 8px 10px;
+  background: #080808;
+  border: 1px solid #111;
+  border-radius: 8px;
+  font-size: 10px;
+  color: #2a2a2a;
+  font-style: italic;
+  text-align: center;
+}
+
+#workskin details.ph-quotes > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 8px 12px;
+  font-size: 10px;
+  color: #1d9bf0;
+  border-top: 1px solid #0f0f0f;
+}
+
+#workskin details.ph-quotes > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-quotes-inner {
+  background: #030303;
+}
+
+#workskin .ph-ig-bar {
+  display: table;
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #111;
+}
+
+#workskin .ph-ig-bar-l {
+  display: table-cell;
+  vertical-align: middle;
+  width: 30px;
+}
+
+#workskin .ph-ig-bar-c {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ph-ig-bar-r {
+  display: table-cell;
+  vertical-align: middle;
+  width: 30px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .ph-ig-verified {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 12px;
+  font-size: 7px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+#workskin .ph-ig-profile {
+  display: block;
+  padding: 10px 12px 6px;
+}
+
+#workskin .ph-ig-profile-top {
+  display: table;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+#workskin .ph-ig-av-cell {
+  display: table-cell;
+  vertical-align: middle;
+  width: 70px;
+}
+
+#workskin .ph-ig-av-ring {
+  display: block;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 2px;
+}
+
+#workskin .ph-ig-av-inner {
+  display: block;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #000;
+  overflow: hidden;
+  text-align: center;
+  line-height: 58px;
+}
+
+#workskin .ph-ig-av-inner img {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: block;
+}
+
+#workskin .ph-ig-stats-cell {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .ph-ig-stats {
+  display: table;
+  width: 100%;
+}
+
+#workskin .ph-ig-stat {
+  display: table-cell;
+  text-align: center;
+}
+
+#workskin .ph-ig-stat-n {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+}
+
+#workskin .ph-ig-stat-l {
+  display: block;
+  font-size: 9px;
+  color: #888;
+  margin-top: 1px;
+}
+
+#workskin .ph-ig-bio {
+  display: block;
+  padding: 0 12px 6px;
+}
+
+#workskin .ph-ig-bio-name {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+#workskin .ph-ig-bio-text {
+  display: block;
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .ph-ig-btns {
+  display: table;
+  width: 100%;
+  padding: 0 12px 8px;
+  box-sizing: border-box;
+}
+
+#workskin .ph-ig-btn-c {
+  display: table-cell;
+  padding-right: 4px;
+}
+
+#workskin .ph-ig-btn-c:last-child {
+  padding-right: 0;
+}
+
+#workskin .ph-ig-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background: #1a1a1a;
+  border-radius: 7px;
+  padding: 5px 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .ph-ig-hls {
+  display: block;
+  padding: 2px 12px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#workskin .ph-ig-hl {
+  display: inline-block;
+  text-align: center;
+  margin-right: 10px;
+  vertical-align: top;
+  white-space: normal;
+  width: 54px;
+}
+
+#workskin .ph-ig-hl-ring {
+  display: block;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #2a2a2a;
+  background: #0d0d0d;
+  text-align: center;
+  line-height: 48px;
+  font-size: 18px;
+  margin: 0 auto 3px;
+}
+
+#workskin .ph-ig-hl-lbl {
+  display: block;
+  font-size: 9px;
+  color: #888;
+}
+
+#workskin .ph-ig-tabs {
+  display: table;
+  width: 100%;
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+}
+
+#workskin .ph-ig-tab {
+  display: table-cell;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+#workskin .ph-ig-tab.on {
+  color: #fff;
+  border-bottom: 1px solid #fff;
+}
+
+#workskin .ph-ig-grid-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 1px;
+}
+
+#workskin .ph-ig-grid-c {
+  display: table-cell;
+  width: 33.33%;
+  padding-right: 1px;
+}
+
+#workskin .ph-ig-grid-c:last-child {
+  padding-right: 0;
+}
+
+#workskin .ph-ig-thumb {
+  display: block;
+  width: 100%;
+  height: 78px;
+  background: #0d0d0d;
+  overflow: hidden;
+}
+
+#workskin .ph-ig-thumb img {
+  width: 100%;
+  height: 78px;
+  display: block;
+}
+
+#workskin details.ph-post > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+}
+
+#workskin details.ph-post > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.ph-post[open] > summary {
+  display: none;
+}
+
+#workskin .ph-post-back {
+  display: block;
+  text-align: center;
+  padding: 6px;
+  border-bottom: 1px solid #111;
+}
+
+#workskin details.ph-post-back-d > summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 10px;
+  color: #333;
+  letter-spacing: 0.1em;
+}
+
+#workskin details.ph-post-back-d > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.ph-post-back-d[open] ~ .ph-post-full {
+  display: none;
+}
+
+#workskin details.ph-post-back-d[open] ~ .ph-ig-grid-section {
+  display: block;
+}
+
+#workskin .ph-post-header {
+  display: table;
+  width: 100%;
+  padding: 8px 10px;
+  box-sizing: border-box;
+}
+
+#workskin .ph-post-av-c {
+  display: table-cell;
+  vertical-align: middle;
+  width: 32px;
+}
+
+#workskin .ph-post-av-ring {
+  display: block;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 1px;
+}
+
+#workskin .ph-post-av-inner {
+  display: block;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #000;
+  overflow: hidden;
+  text-align: center;
+  line-height: 26px;
+}
+
+#workskin .ph-post-av-inner img {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: block;
+}
+
+#workskin .ph-post-info-c {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .ph-post-uname {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ph-post-loc {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .ph-post-menu {
+  display: table-cell;
+  vertical-align: middle;
+  width: 22px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .ph-post-img {
+  display: block;
+  width: 100%;
+  background: #0d0d0d;
+  overflow: hidden;
+}
+
+#workskin .ph-post-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 260px;
+}
+
+#workskin .ph-carousel-dots {
+  display: block;
+  text-align: center;
+  padding: 4px 0;
+}
+
+#workskin .ph-dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #222;
+  margin: 0 2px;
+  vertical-align: middle;
+}
+
+#workskin .ph-dot.on {
+  background: #3897f0;
+}
+
+#workskin details.ph-slide > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  text-align: center;
+  padding: 4px 0;
+}
+
+#workskin details.ph-slide > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-next-btn {
+  display: inline-block;
+  border: 1px solid #1a1a1a;
+  border-radius: 6px;
+  padding: 3px 12px;
+  font-size: 10px;
+  color: #666;
+}
+
+#workskin details.ph-slide[open] > summary {
+  display: none;
+}
+
+#workskin .ph-post-actions {
+  display: table;
+  width: 100%;
+  padding: 6px 10px 2px;
+  box-sizing: border-box;
+}
+
+#workskin .ph-post-actions-l {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .ph-post-actions-r {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+}
+
+#workskin .ph-action {
+  display: inline-block;
+  font-size: 18px;
+  margin-right: 8px;
+  color: #fff;
+  vertical-align: middle;
+}
+
+#workskin .ph-post-likes {
+  display: block;
+  padding: 2px 10px 2px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ph-post-caption {
+  display: block;
+  padding: 2px 10px 3px;
+  font-size: 11px;
+  color: #fff;
+  line-height: 1.5;
+}
+
+#workskin .ph-caption-u {
+  font-weight: 700;
+  margin-right: 3px;
+}
+
+#workskin .ph-post-time {
+  display: block;
+  padding: 0 10px 6px;
+  font-size: 9px;
+  color: #333;
+  letter-spacing: 0.04em;
+}
+
+#workskin details.ph-translate > summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 10px;
+  color: #888;
+  text-decoration: underline;
+  padding: 0 10px 6px;
+  text-underline-offset: 2px;
+}
+
+#workskin details.ph-translate > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-translated {
+  display: block;
+  padding: 2px 10px 6px;
+  font-size: 10px;
+  color: #888;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+#workskin details.ph-comments > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 10px;
+  color: #444;
+  padding: 4px 10px 6px;
+  border-top: 1px solid #0a0a0a;
+}
+
+#workskin details.ph-comments > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ph-comment {
+  display: table;
+  width: 100%;
+  padding: 4px 10px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #080808;
+}
+
+#workskin .ph-comment-av-c {
+  display: table-cell;
+  vertical-align: top;
+  width: 24px;
+}
+
+#workskin .ph-comment-av {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #1a1a1a;
+  text-align: center;
+  line-height: 20px;
+  font-size: 10px;
+}
+
+#workskin .ph-comment-body-c {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 5px;
+}
+
+#workskin .ph-comment-u {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  margin-right: 2px;
+}
+
+#workskin .ph-comment-t {
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .ph-comment-meta {
+  display: block;
+  font-size: 9px;
+  color: #333;
+  margin-top: 2px;
+}
+
+#workskin .phone-state,
+#workskin .ig-state {
+  display: none;
+}
+
+#workskin .phone-wrap {
+  width: 300px;
+  margin: 3em auto;
+  font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif;
+}
+
+#workskin .phone-shell {
+  background: #000;
+  border-radius: 42px;
+  padding: 12px;
+  position: relative;
+  box-shadow: 0 0 0 2px #1a1a1a, 0 0 0 10px #0a0a0a, 0 30px 80px rgba(0,0,0,0.9);
+}
+
+#workskin .phone-notch {
+  display: block;
+  width: 80px;
+  height: 20px;
+  background: #000;
+  border-radius: 10px;
+  margin: 0 auto 2px;
+}
+
+#workskin .phone-screen {
+  background: #0a0a0a;
+  border-radius: 30px;
+  overflow: hidden;
+  position: relative;
+  height: 580px;
+}
+
+#workskin .stage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+#workskin .stage-off {
+  opacity: 1;
+}
+
+#workskin .phone-wrap #ph-lock:checked ~ .phone-shell .phone-screen .stage-off {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-lock:checked ~ .phone-shell .phone-screen .stage-lock {
+  opacity: 1;
+}
+
+#workskin .phone-wrap #ph-home:checked ~ .phone-shell .phone-screen .stage-off {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-home:checked ~ .phone-shell .phone-screen .stage-lock {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-home:checked ~ .phone-shell .phone-screen .stage-home {
+  opacity: 1;
+}
+
+#workskin .phone-wrap #ph-ig:checked ~ .phone-shell .phone-screen .stage-off {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-ig:checked ~ .phone-shell .phone-screen .stage-lock {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-ig:checked ~ .phone-shell .phone-screen .stage-home {
+  opacity: 0;
+}
+
+#workskin .phone-wrap #ph-ig:checked ~ .phone-shell .phone-screen .stage-ig {
+  opacity: 1;
+}
+
+#workskin .phone-wrap #ig-2:checked ~ .phone-shell .phone-screen .ig-slide-1 {
+  display: none;
+}
+
+#workskin .phone-wrap #ig-2:checked ~ .phone-shell .phone-screen .ig-slide-2 {
+  display: block;
+}
+
+#workskin .phone-wrap #ig-3:checked ~ .phone-shell .phone-screen .ig-slide-1 {
+  display: none;
+}
+
+#workskin .phone-wrap #ig-3:checked ~ .phone-shell .phone-screen .ig-slide-3 {
+  display: block;
+}
+
+#workskin .phone-wrap #ig-2:checked ~ .phone-shell .phone-screen .ig-dot-1 {
+  background: #333;
+}
+
+#workskin .phone-wrap #ig-2:checked ~ .phone-shell .phone-screen .ig-dot-2 {
+  background: #fff;
+}
+
+#workskin .phone-wrap #ig-3:checked ~ .phone-shell .phone-screen .ig-dot-1 {
+  background: #333;
+}
+
+#workskin .phone-wrap #ig-3:checked ~ .phone-shell .phone-screen .ig-dot-3 {
+  background: #fff;
+}
+
+#workskin .wake-label {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  cursor: pointer;
+  text-align: center;
+  padding-top: 44%;
+  box-sizing: border-box;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #444;
+}
+
+#workskin .lock {
+  background: #000;
+  color: #fff;
+  min-height: 100%;
+}
+
+#workskin .lock-wallpaper {
+  display: block;
+  width: 100%;
+  max-height: 180px;
+  overflow: hidden;
+}
+
+#workskin .lock-wallpaper img {
+  width: 100%;
+  display: block;
+}
+
+#workskin .lock-date {
+  text-align: center;
+  padding: 12px 20px 0;
+}
+
+#workskin .lock-date small {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: rgba(255,255,255,0.5);
+}
+
+#workskin .lock-time {
+  font-size: 56px;
+  font-weight: 200;
+  line-height: 1;
+  margin-top: 4px;
+  text-align: center;
+}
+
+#workskin .lock-notifs {
+  padding: 14px 10px 60px;
+}
+
+#workskin .notif {
+  display: table;
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(38,38,42,0.88);
+  border-radius: 13px;
+  padding: 9px 11px;
+  margin-bottom: 6px;
+}
+
+#workskin .notif-ic {
+  display: table-cell;
+  vertical-align: middle;
+  width: 32px;
+  height: 30px;
+  border-radius: 7px;
+  text-align: center;
+  line-height: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .notif-main {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .notif-head {
+  display: table;
+  width: 100%;
+  margin-bottom: 2px;
+}
+
+#workskin .notif-head span:first-child {
+  display: table-cell;
+  font-size: 10px;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+#workskin .notif-head span:last-child {
+  display: table-cell;
+  font-size: 10px;
+  color: #666;
+  text-align: right;
+}
+
+#workskin .notif-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .notif-body-text {
+  font-size: 12px;
+  color: #ccc;
+}
+
+#workskin .lock-swipe {
+  display: block;
+  text-align: center;
+  padding: 12px 0 18px;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: rgba(255,255,255,0.4);
+  cursor: pointer;
+}
+
+#workskin .home {
+  background: #000;
+  min-height: 100%;
+}
+
+#workskin .home-grid {
+  display: block;
+  padding: 40px 14px 16px;
+}
+
+#workskin .home-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+#workskin .home-cell {
+  display: table-cell;
+  width: 25%;
+  text-align: center;
+  vertical-align: top;
+}
+
+#workskin .home-icon {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  background: rgba(255,255,255,0.1);
+  margin: 0 auto 4px;
+  text-align: center;
+  line-height: 52px;
+  font-size: 22px;
+  color: rgba(255,255,255,0.5);
+}
+
+#workskin .home-lbl {
+  display: block;
+  font-size: 10px;
+  color: rgba(255,255,255,0.6);
+}
+
+#workskin .home-ig {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  margin: 0 auto 4px;
+  text-align: center;
+  line-height: 52px;
+  font-size: 22px;
+  cursor: pointer;
+  position: relative;
+}
+
+#workskin .home-ig-badge {
+  display: block;
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ef4444;
+  font-size: 8px;
+  text-align: center;
+  line-height: 18px;
+  color: #fff;
+  font-weight: 700;
+}
+
+#workskin .ig-screen {
+  background: #000;
+  color: #fff;
+  min-height: 100%;
+}
+
+#workskin .ig-topbar {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 8px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #111;
+}
+
+#workskin .ig-back {
+  display: table-cell;
+  vertical-align: middle;
+  width: 30px;
+}
+
+#workskin .ig-back label {
+  display: block;
+  font-size: 20px;
+  color: #fff;
+  cursor: pointer;
+}
+
+#workskin .ig-username {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-topbar-r {
+  display: table-cell;
+  vertical-align: middle;
+  width: 30px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .ig-check {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 13px;
+  font-size: 8px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+#workskin .ig-profile-row {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 6px;
+  box-sizing: border-box;
+}
+
+#workskin .ig-av-wrap {
+  display: table-cell;
+  vertical-align: middle;
+  width: 68px;
+}
+
+#workskin .ig-av-ring {
+  display: block;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 2px;
+}
+
+#workskin .ig-av-inner {
+  display: block;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #000;
+  overflow: hidden;
+}
+
+#workskin .ig-av-inner img {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: block;
+}
+
+#workskin .ig-stats-wrap {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .ig-stat {
+  display: inline-block;
+  text-align: center;
+  width: 30%;
+}
+
+#workskin .ig-stat-n {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-stat-l {
+  display: block;
+  font-size: 9px;
+  color: #888;
+}
+
+#workskin .ig-bio-wrap {
+  padding: 0 12px 6px;
+}
+
+#workskin .ig-bio-name {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+#workskin .ig-bio-text {
+  display: block;
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .ig-btns-row {
+  display: table;
+  width: 100%;
+  padding: 0 12px 8px;
+  box-sizing: border-box;
+}
+
+#workskin .ig-btn {
+  display: table-cell;
+  text-align: center;
+  background: #1a1a1a;
+  border-radius: 7px;
+  padding: 5px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .ig-hls-row {
+  display: block;
+  padding: 2px 12px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#workskin .ig-hl {
+  display: inline-block;
+  text-align: center;
+  margin-right: 10px;
+  vertical-align: top;
+  width: 52px;
+  white-space: normal;
+}
+
+#workskin .ig-hl-ring {
+  display: block;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid #2a2a2a;
+  background: #0d0d0d;
+  text-align: center;
+  line-height: 46px;
+  font-size: 18px;
+  margin: 0 auto 3px;
+}
+
+#workskin .ig-hl-lbl {
+  display: block;
+  font-size: 9px;
+  color: #888;
+}
+
+#workskin .ig-tabs-row {
+  display: table;
+  width: 100%;
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+}
+
+#workskin .ig-tab {
+  display: table-cell;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+#workskin .ig-tab-on {
+  color: #fff;
+  border-bottom: 1px solid #fff;
+}
+
+#workskin .ig-grid-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 1px;
+}
+
+#workskin .ig-grid-c {
+  display: table-cell;
+  width: 33.33%;
+  padding-right: 1px;
+}
+
+#workskin .ig-grid-c:last-child {
+  padding-right: 0;
+}
+
+#workskin .ig-thumb {
+  display: block;
+  width: 100%;
+  height: 78px;
+  background: #0d0d0d;
+  overflow: hidden;
+}
+
+#workskin .ig-thumb-tap {
+  text-align: center;
+  line-height: 78px;
+  font-size: 24px;
+  background: #1a1209;
+  text-decoration: none;
+  cursor: pointer;
+  color: #5a4a2a;
+}
+
+#workskin .ig-post {
+  border-top: 3px solid #111;
+  margin-top: 2px;
+  padding-top: 4px;
+}
+
+#workskin .ig-post-header {
+  display: table;
+  width: 100%;
+  padding: 8px 10px;
+  box-sizing: border-box;
+}
+
+#workskin .ig-post-info {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .ig-carousel {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  background: #111;
+  overflow: hidden;
+}
+
+#workskin .ig-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+
+#workskin .ig-slide-1 {
+  display: block;
+}
+
+#workskin .ig-dots-row {
+  display: block;
+  text-align: center;
+  padding: 7px 0;
+}
+
+#workskin .ig-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #333;
+  margin: 0 3px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+#workskin .ig-dot-1 {
+  background: #fff;
+}
+
+#workskin .ig-post-actions {
+  display: block;
+  padding: 6px 12px 3px;
+  font-size: 20px;
+  color: #fff;
+}
+
+#workskin .ig-post-likes {
+  display: block;
+  padding: 2px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .ig-post-caption {
+  display: block;
+  padding: 2px 12px 3px;
+  font-size: 12px;
+  color: #fff;
+  line-height: 1.5;
+}
+
+#workskin .ig-post-time {
+  display: block;
+  padding: 0 12px 6px;
+  font-size: 9px;
+  color: #444;
+}
+
+#workskin details.ig-expand > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 10px;
+  color: #888;
+  padding: 3px 12px;
+}
+
+#workskin details.ig-expand > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .ig-translated {
+  font-size: 10px;
+  color: #888;
+  font-style: italic;
+  padding: 2px 12px 4px;
+  line-height: 1.5;
+}
+
+#workskin .ig-comment {
+  display: table;
+  width: 100%;
+  padding: 4px 12px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #080808;
+}
+
+#workskin .ig-comment-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 24px;
+  text-align: center;
+  font-size: 14px;
+}
+
+#workskin .ig-comment-body {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 6px;
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .ig-comment-meta {
+  display: block;
+  font-size: 9px;
+  color: #333;
+  margin-top: 2px;
+}
+
+#workskin .pv6-wrap * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#workskin .pv6-wrap {
+  width: 292px;
+  margin: 3em auto;
+  font-family: -apple-system,'Helvetica Neue',Arial,sans-serif;
+}
+
+#workskin .pv6-shell {
+  background: #0d0d0d;
+  border-radius: 44px;
+  padding: 11px;
+  box-shadow: 0 0 0 2px #1e1e1e,0 0 0 9px #111,0 30px 70px rgba(0,0,0,.9);
+}
+
+#workskin .pv6-notch {
+  display: block;
+  width: 80px;
+  height: 20px;
+  background: #000;
+  border-radius: 10px;
+  margin: 0 auto 2px;
+}
+
+#workskin .pv6-screen {
+  background: #000;
+  border-radius: 32px;
+  overflow: hidden;
+  height: 530px;
+  position: relative;
+}
+
+#workskin .pv6-pane {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #000;
+  display: none;
+}
+
+#workskin .pv6-pane::-webkit-scrollbar {
+  width: 2px;
+}
+
+#workskin .pv6-pane::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+}
+
+#workskin #pv6-off {
+  display: block;
+}
+
+#workskin .pv6-pane:target {
+  display: block;
+}
+
+#workskin #pv6-lock:target ~ #pv6-off,
+#workskin #pv6-home:target ~ #pv6-off,
+#workskin #pv6-ig:target ~ #pv6-off,
+#workskin #pv6-post:target ~ #pv6-off {
+  display: none;
+}
+
+#workskin .pv6-cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  text-decoration: none;
+}
+
+#workskin .pv6-back {
+  display: block;
+  width: 30px;
+  font-size: 22px;
+  color: #fff;
+  text-decoration: none;
+  line-height: 1;
+}
+
+#workskin .pv6-off {
+  background: #000;
+  height: 530px;
+  position: relative;
+}
+
+#workskin .pv6-off-bar {
+  display: block;
+  width: 36px;
+  height: 4px;
+  background: #141414;
+  border-radius: 2px;
+  margin: 0 auto 6px;
+}
+
+#workskin .pv6-off-hint {
+  display: block;
+  text-align: center;
+  font-size: 9px;
+  color: #1a1a1a;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  padding-top: 45%;
+}
+
+#workskin .pv6-lock {
+  height: 530px;
+  position: relative;
+}
+
+#workskin .pv6-lock-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+#workskin .pv6-lock-bg img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#workskin .pv6-lock-ui {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+#workskin .pv6-clock {
+  display: block;
+  text-align: center;
+  padding-top: 44px;
+}
+
+#workskin .pv6-hm {
+  display: block;
+  font-size: 64px;
+  font-weight: 100;
+  color: #fff;
+  letter-spacing: -3px;
+  line-height: 1;
+}
+
+#workskin .pv6-dt {
+  display: block;
+  text-align: center;
+  font-size: 11px;
+  color: rgba(255,255,255,.55);
+  margin-top: 3px;
+  letter-spacing: .07em;
+}
+
+#workskin .pv6-nfs {
+  display: block;
+  padding: 14px 10px 0;
+}
+
+#workskin .pv6-nf {
+  display: table;
+  width: 100%;
+  background: rgba(22,22,24,.9);
+  border-radius: 13px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+
+#workskin .pv6-nf-ic {
+  display: table-cell;
+  vertical-align: middle;
+  width: 28px;
+  height: 26px;
+  border-radius: 7px;
+  text-align: center;
+  line-height: 26px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .pv6-nf-b {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .pv6-nf-r {
+  display: table;
+  width: 100%;
+  margin-bottom: 1px;
+}
+
+#workskin .pv6-nf-app {
+  display: table-cell;
+  font-size: 9px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+#workskin .pv6-nf-tm {
+  display: table-cell;
+  font-size: 9px;
+  color: #555;
+  text-align: right;
+}
+
+#workskin .pv6-nf-title {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .pv6-nf-msg {
+  display: block;
+  font-size: 10px;
+  color: #aaa;
+}
+
+#workskin .pv6-swipe {
+  display: block;
+  text-align: center;
+  padding: 14px 0 18px;
+  font-size: 9px;
+  color: rgba(255,255,255,.28);
+  letter-spacing: .25em;
+  text-transform: uppercase;
+}
+
+#workskin .pv6-home {
+  min-height: 530px;
+  position: relative;
+}
+
+#workskin .pv6-home-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+#workskin .pv6-home-bg img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#workskin .pv6-home-ui {
+  position: relative;
+  z-index: 2;
+  padding: 30px 14px 16px;
+}
+
+#workskin .pv6-home-time {
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255,255,255,.75);
+  margin-bottom: 26px;
+}
+
+#workskin .pv6-app-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+#workskin .pv6-ac {
+  display: table-cell;
+  width: 25%;
+  text-align: center;
+  vertical-align: top;
+}
+
+#workskin .pv6-ai {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  background: rgba(255,255,255,.1);
+  margin: 0 auto 4px;
+  text-align: center;
+  line-height: 52px;
+  font-size: 22px;
+  color: rgba(255,255,255,.5);
+  position: relative;
+}
+
+#workskin .pv6-al {
+  display: block;
+  font-size: 9px;
+  color: rgba(255,255,255,.65);
+  text-align: center;
+}
+
+#workskin .pv6-ig-icon {
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  color: #fff;
+}
+
+#workskin .pv6-badge {
+  display: block;
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ef4444;
+  font-size: 8px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  line-height: 18px;
+}
+
+#workskin .pv6-lock-link {
+  display: block;
+  text-align: right;
+  padding-top: 230px;
+  padding-right: 6px;
+}
+
+#workskin .pv6-lock-link a {
+  font-size: 9px;
+  color: rgba(255,255,255,.2);
+  letter-spacing: .1em;
+  text-decoration: none;
+}
+
+#workskin .pv6-ig {
+  background: #000;
+  color: #fff;
+  min-height: 530px;
+}
+
+#workskin .pv6-ig-bar {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 8px;
+  border-bottom: 1px solid #111;
+  background: #000;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+#workskin .pv6-ig-bar > * {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .pv6-ig-bar-m {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .pv6-ig-bar-r {
+  width: 30px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .pv6-chk {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 13px;
+  font-size: 8px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+#workskin .pv6-ig-prof {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 6px;
+}
+
+#workskin .pv6-av-ring {
+  display: table-cell;
+  vertical-align: middle;
+  width: 72px;
+}
+
+#workskin .pv6-av-ring > span {
+  display: block;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 2px;
+}
+
+#workskin .pv6-av-in {
+  display: block;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #000;
+  overflow: hidden;
+}
+
+#workskin .pv6-av-in img {
+  width: 64px;
+  height: 64px;
+  display: block;
+  border-radius: 50%;
+}
+
+#workskin .pv6-ig-stats {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .pv6-ig-stat {
+  display: inline-block;
+  text-align: center;
+  width: 30%;
+}
+
+#workskin .pv6-sn {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .pv6-sl {
+  display: block;
+  font-size: 9px;
+  color: #888;
+}
+
+#workskin .pv6-ig-bio {
+  display: block;
+  padding: 0 12px 4px;
+}
+
+#workskin .pv6-bn {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+#workskin .pv6-bs {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .pv6-ig-btns {
+  display: table;
+  width: 100%;
+  padding: 4px 12px 8px;
+}
+
+#workskin .pv6-ib {
+  display: table-cell;
+  text-align: center;
+  background: #1a1a1a;
+  border-radius: 7px;
+  padding: 5px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .pv6-ig-hls {
+  display: block;
+  padding: 2px 12px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#workskin .pv6-hl {
+  display: inline-block;
+  text-align: center;
+  margin-right: 10px;
+  vertical-align: top;
+  width: 58px;
+  white-space: normal;
+}
+
+#workskin .pv6-hl-r {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid #2a2a2a;
+  background: #0d0d0d;
+  text-align: center;
+  line-height: 52px;
+  font-size: 20px;
+  margin: 0 auto 3px;
+}
+
+#workskin .pv6-hl-l {
+  display: block;
+  font-size: 9px;
+  color: #bbb;
+}
+
+#workskin .pv6-ig-tabs {
+  display: table;
+  width: 100%;
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+  margin-bottom: 1px;
+}
+
+#workskin .pv6-it {
+  display: table-cell;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+#workskin .pv6-it-on {
+  color: #fff;
+  border-bottom: 1px solid #fff;
+}
+
+#workskin .pv6-ig-grid {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#workskin .pv6-ig-grid .pv6-th {
+  display: table-cell;
+  width: 33.33%;
+  height: 86px;
+  background: #0d0d0d;
+  overflow: hidden;
+  position: relative;
+  border-right: 1px solid #000;
+  vertical-align: top;
+}
+
+#workskin .pv6-ig-grid .pv6-th:last-child {
+  border-right: none;
+}
+
+#workskin .pv6-th img {
+  width: 100%;
+  height: 86px;
+  display: block;
+}
+
+#workskin .pv6-th-multi {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  font-size: 10px;
+  color: #fff;
+}
+
+#workskin .pv6-post {
+  background: #000;
+  color: #fff;
+  min-height: 530px;
+}
+
+#workskin .pv6-post-bar {
+  display: table;
+  width: 100%;
+  padding: 8px 12px;
+  border-bottom: 1px solid #111;
+  background: #000;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+#workskin .pv6-post-bar > * {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .pv6-post-bar-m {
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .pv6-post-bar-r {
+  width: 30px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .pv6-post-hd {
+  display: table;
+  width: 100%;
+  padding: 8px 10px;
+}
+
+#workskin .pv6-sm-ring {
+  display: table-cell;
+  vertical-align: middle;
+  width: 36px;
+}
+
+#workskin .pv6-sm-ring > span {
+  display: block;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 1.5px;
+}
+
+#workskin .pv6-sm-in {
+  display: block;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: #111;
+  border: 1.5px solid #000;
+  overflow: hidden;
+}
+
+#workskin .pv6-sm-in img {
+  width: 29px;
+  height: 29px;
+  display: block;
+  border-radius: 50%;
+}
+
+#workskin .pv6-post-ui {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .pv6-post-loc {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin details.pv6-slide > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+#workskin details.pv6-slide > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.pv6-slide[open] > summary {
+  display: none;
+}
+
+#workskin .pv6-car-img {
+  width: 100%;
+  display: block;
+  max-height: 265px;
+}
+
+#workskin .pv6-slide-hint {
+  text-align: center;
+  padding: 5px;
+  font-size: 10px;
+  color: #555;
+  background: #000;
+}
+
+#workskin .pv6-pa {
+  display: block;
+  padding: 8px 12px 4px;
+  font-size: 20px;
+  color: #fff;
+}
+
+#workskin .pv6-pl {
+  display: block;
+  padding: 2px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .pv6-pc {
+  display: block;
+  padding: 4px 12px 3px;
+  font-size: 12px;
+  color: #fff;
+  line-height: 1.65;
+}
+
+#workskin .pv6-pu {
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+#workskin .pv6-pt {
+  display: block;
+  padding: 0 12px 6px;
+  font-size: 9px;
+  color: #444;
+}
+
+#workskin details.pv6-expand > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 2px 12px 5px;
+  font-size: 10px;
+  color: #555;
+}
+
+#workskin details.pv6-expand > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .pv6-tr {
+  padding: 4px 12px 8px;
+  font-size: 11px;
+  color: #aaa;
+  font-style: italic;
+  line-height: 1.65;
+  border-top: 1px solid #0d0d0d;
+}
+
+#workskin .pv6-cm {
+  display: table;
+  width: 100%;
+  padding: 5px 12px;
+  border-bottom: 1px solid #080808;
+}
+
+#workskin .pv6-cm-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 22px;
+  font-size: 13px;
+}
+
+#workskin .pv6-cm-b {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 6px;
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .pv6-cm-u {
+  font-weight: 700;
+  color: #fff;
+  margin-right: 3px;
+}
+
+#workskin .pv6-cm-m {
+  display: block;
+  font-size: 9px;
+  color: #2a2a2a;
+  margin-top: 1px;
+}
+
+#workskin .pv6-lock-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.52);
+}
+
+#workskin .pv6-home-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.68);
+}
+
+#workskin .yk-wrap * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#workskin .yk-wrap {
+  width: 292px;
+  margin: 3em auto;
+  font-family: -apple-system,'Helvetica Neue',Arial,sans-serif;
+}
+
+#workskin .yk-shell {
+  background: #0d0d0d;
+  border-radius: 44px;
+  padding: 11px;
+  box-shadow: 0 0 0 2px #1e1e1e,0 0 0 9px #111,0 30px 70px rgba(0,0,0,.9);
+}
+
+#workskin .yk-notch {
+  display: block;
+  width: 80px;
+  height: 20px;
+  background: #000;
+  border-radius: 10px;
+  margin: 0 auto 2px;
+}
+
+#workskin details.yk-screen {
+  display: block;
+  background: #000;
+  border-radius: 32px;
+  overflow: hidden;
+}
+
+#workskin details.yk-screen > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+#workskin details.yk-screen > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.yk-screen[open] > summary {
+  display: none;
+}
+
+#workskin .yk-off {
+  height: 530px;
+  background: #000;
+  position: relative;
+  display: block;
+}
+
+#workskin .yk-off-bar {
+  display: block;
+  width: 36px;
+  height: 4px;
+  background: #141414;
+  border-radius: 2px;
+  margin: 0 auto 8px;
+  padding-top: 45%;
+}
+
+#workskin .yk-off-hint {
+  display: block;
+  text-align: center;
+  font-size: 9px;
+  color: #222;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  padding-top: 8px;
+}
+
+#workskin .yk-lock {
+  height: 530px;
+  position: relative;
+  overflow: hidden;
+  background: #000;
+}
+
+#workskin .yk-lock-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+#workskin .yk-lock-bg img {
+  width: 100%;
+  display: block;
+}
+
+#workskin .yk-lock-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,.48);
+}
+
+#workskin .yk-lock-ui {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+#workskin .yk-clock {
+  display: block;
+  text-align: center;
+  padding-top: 44px;
+}
+
+#workskin .yk-hm {
+  display: block;
+  font-size: 64px;
+  font-weight: 100;
+  color: #fff;
+  letter-spacing: -3px;
+  line-height: 1;
+}
+
+#workskin .yk-dt {
+  display: block;
+  text-align: center;
+  font-size: 11px;
+  color: rgba(255,255,255,.55);
+  margin-top: 3px;
+  letter-spacing: .07em;
+}
+
+#workskin .yk-nfs {
+  display: block;
+  padding: 14px 10px 0;
+}
+
+#workskin .yk-nf {
+  display: table;
+  width: 100%;
+  background: rgba(22,22,24,.9);
+  border-radius: 13px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+
+#workskin .yk-nf-ic {
+  display: table-cell;
+  vertical-align: middle;
+  width: 28px;
+  height: 26px;
+  border-radius: 7px;
+  text-align: center;
+  line-height: 26px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .yk-nf-b {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .yk-nf-r {
+  display: table;
+  width: 100%;
+  margin-bottom: 1px;
+}
+
+#workskin .yk-nf-app {
+  display: table-cell;
+  font-size: 9px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+#workskin .yk-nf-tm {
+  display: table-cell;
+  font-size: 9px;
+  color: #555;
+  text-align: right;
+}
+
+#workskin .yk-nf-title {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .yk-nf-msg {
+  display: block;
+  font-size: 10px;
+  color: #aaa;
+}
+
+#workskin .yk-swipe {
+  display: block;
+  text-align: center;
+  padding: 14px 0 18px;
+  font-size: 9px;
+  color: rgba(255,255,255,.28);
+  letter-spacing: .25em;
+  text-transform: uppercase;
+}
+
+#workskin .yk-home {
+  min-height: 530px;
+  position: relative;
+  overflow: hidden;
+}
+
+#workskin .yk-home-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+#workskin .yk-home-bg img {
+  width: 100%;
+  display: block;
+}
+
+#workskin .yk-home-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,.62);
+}
+
+#workskin .yk-home-ui {
+  position: relative;
+  z-index: 2;
+  padding: 30px 14px 16px;
+}
+
+#workskin .yk-home-time {
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255,255,255,.75);
+  margin-bottom: 26px;
+}
+
+#workskin .yk-app-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+#workskin .yk-ac {
+  display: table-cell;
+  width: 25%;
+  text-align: center;
+  vertical-align: top;
+}
+
+#workskin .yk-ai {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  background: rgba(255,255,255,.1);
+  margin: 0 auto 4px;
+  text-align: center;
+  line-height: 52px;
+  font-size: 22px;
+  color: rgba(255,255,255,.5);
+  position: relative;
+}
+
+#workskin .yk-al {
+  display: block;
+  font-size: 9px;
+  color: rgba(255,255,255,.65);
+  text-align: center;
+}
+
+#workskin .yk-app-naver {
+  background: #03c75a;
+  color: #fff;
+  font-weight: 900;
+}
+
+#workskin .yk-app-yt {
+  background: #ff0000;
+  color: #fff;
+}
+
+#workskin .yk-app-ig {
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  color: #fff;
+}
+
+#workskin .yk-app-mail {
+  background: #1a82ff;
+  color: #fff;
+}
+
+#workskin .yk-app-gallery {
+  background: #2c2c2e;
+  color: #fff;
+}
+
+#workskin .yk-badge {
+  display: block;
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ef4444;
+  font-size: 8px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  line-height: 18px;
+}
+
+#workskin .yk-bar {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 8px;
+  border-bottom: 1px solid #111;
+  background: #000;
+}
+
+#workskin .yk-bar > * {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+#workskin .yk-bar-m {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .yk-bar-r {
+  width: 30px;
+  text-align: right;
+  font-size: 14px;
+  color: #fff;
+}
+
+#workskin .yk-chk {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  background: #3897f0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 13px;
+  font-size: 8px;
+  color: #fff;
+  font-weight: 700;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+#workskin .yk-ig {
+  background: #000;
+  color: #fff;
+}
+
+#workskin .yk-ig-prof {
+  display: table;
+  width: 100%;
+  padding: 10px 12px 6px;
+}
+
+#workskin .yk-av-ring {
+  display: table-cell;
+  vertical-align: middle;
+  width: 72px;
+}
+
+#workskin .yk-av-ring > span {
+  display: block;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 2px;
+}
+
+#workskin .yk-av-in {
+  display: block;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #000;
+  overflow: hidden;
+}
+
+#workskin .yk-av-in img {
+  width: 64px;
+  height: 64px;
+  display: block;
+  border-radius: 50%;
+}
+
+#workskin .yk-ig-stats {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+
+#workskin .yk-ig-stat {
+  display: inline-block;
+  text-align: center;
+  width: 30%;
+}
+
+#workskin .yk-sn {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .yk-sl {
+  display: block;
+  font-size: 9px;
+  color: #888;
+}
+
+#workskin .yk-ig-bio {
+  display: block;
+  padding: 0 12px 4px;
+}
+
+#workskin .yk-bn {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+#workskin .yk-bs {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .yk-ig-btns {
+  display: table;
+  width: 100%;
+  padding: 4px 12px 8px;
+}
+
+#workskin .yk-ib {
+  display: table-cell;
+  text-align: center;
+  background: #1a1a1a;
+  border-radius: 7px;
+  padding: 5px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#workskin .yk-ig-hls {
+  display: block;
+  padding: 2px 12px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#workskin .yk-hl {
+  display: inline-block;
+  text-align: center;
+  margin-right: 10px;
+  vertical-align: top;
+  width: 58px;
+  white-space: normal;
+}
+
+#workskin .yk-hl-r {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid #2a2a2a;
+  background: #0d0d0d;
+  text-align: center;
+  line-height: 52px;
+  font-size: 20px;
+  margin: 0 auto 3px;
+}
+
+#workskin .yk-hl-l {
+  display: block;
+  font-size: 9px;
+  color: #bbb;
+}
+
+#workskin .yk-ig-tabs {
+  display: table;
+  width: 100%;
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+  margin-bottom: 1px;
+}
+
+#workskin .yk-it {
+  display: table-cell;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+#workskin .yk-it-on {
+  color: #fff;
+  border-bottom: 1px solid #fff;
+}
+
+#workskin .yk-ig-grid {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#workskin .yk-ig-grid .yk-th {
+  display: table-cell;
+  width: 33.33%;
+  height: 86px;
+  background: #0d0d0d;
+  overflow: hidden;
+  position: relative;
+  border-right: 1px solid #000;
+  vertical-align: top;
+}
+
+#workskin .yk-ig-grid .yk-th:last-child {
+  border-right: none;
+}
+
+#workskin .yk-th img {
+  width: 100%;
+  height: 86px;
+  display: block;
+}
+
+#workskin .yk-th-multi {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  font-size: 10px;
+  color: #fff;
+}
+
+#workskin .yk-post {
+  background: #000;
+  color: #fff;
+}
+
+#workskin .yk-post-hd {
+  display: table;
+  width: 100%;
+  padding: 8px 10px;
+}
+
+#workskin .yk-sm-ring {
+  display: table-cell;
+  vertical-align: middle;
+  width: 36px;
+}
+
+#workskin .yk-sm-ring > span {
+  display: block;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+  padding: 1.5px;
+}
+
+#workskin .yk-sm-in {
+  display: block;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: #111;
+  border: 1.5px solid #000;
+  overflow: hidden;
+}
+
+#workskin .yk-sm-in img {
+  width: 29px;
+  height: 29px;
+  display: block;
+  border-radius: 50%;
+}
+
+#workskin .yk-post-ui {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 8px;
+}
+
+#workskin .yk-post-loc {
+  display: block;
+  font-size: 10px;
+  color: #888;
+}
+
+#workskin .yk-post-more {
+  display: table-cell;
+  vertical-align: middle;
+  width: 30px;
+  text-align: right;
+  font-size: 16px;
+  color: #fff;
+}
+
+#workskin details.yk-slide > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+#workskin details.yk-slide > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details.yk-slide[open] > summary {
+  display: none;
+}
+
+#workskin .yk-car-img {
+  width: 100%;
+  display: block;
+  max-height: 265px;
+}
+
+#workskin .yk-slide-hint {
+  text-align: center;
+  padding: 5px;
+  font-size: 10px;
+  color: #3897f0;
+  background: #000;
+}
+
+#workskin .yk-pa {
+  display: block;
+  padding: 8px 12px 4px;
+  font-size: 20px;
+  color: #fff;
+}
+
+#workskin .yk-pl {
+  display: block;
+  padding: 2px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#workskin .yk-pc {
+  display: block;
+  padding: 4px 12px 3px;
+  font-size: 12px;
+  color: #fff;
+  line-height: 1.65;
+}
+
+#workskin .yk-pu {
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+#workskin .yk-pt {
+  display: block;
+  padding: 0 12px 6px;
+  font-size: 9px;
+  color: #444;
+}
+
+#workskin details.yk-expand > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 2px 12px 5px;
+  font-size: 10px;
+  color: #3897f0;
+}
+
+#workskin details.yk-expand > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .yk-tr {
+  padding: 4px 12px 8px;
+  font-size: 11px;
+  color: #aaa;
+  font-style: italic;
+  line-height: 1.65;
+  border-top: 1px solid #0d0d0d;
+}
+
+#workskin details.yk-more > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 3px 12px 5px;
+  font-size: 10px;
+  color: #555;
+}
+
+#workskin details.yk-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin .yk-cm {
+  display: table;
+  width: 100%;
+  padding: 5px 12px;
+  border-bottom: 1px solid #080808;
+}
+
+#workskin .yk-cm-av {
+  display: table-cell;
+  vertical-align: top;
+  width: 22px;
+  font-size: 13px;
+}
+
+#workskin .yk-cm-b {
+  display: table-cell;
+  vertical-align: top;
+  padding-left: 6px;
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+#workskin .yk-cm-u {
+  font-weight: 700;
+  color: #fff;
+  margin-right: 3px;
+}
+
+#workskin .yk-cm-m {
+  display: block;
+  font-size: 9px;
+  color: #2a2a2a;
+  margin-top: 1px;
+}
